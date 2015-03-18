@@ -1,4 +1,5 @@
 # Sming
-Let's do smart things!
+**Let's do smart things!**
 
-[Examples](examples)
+## Information
+[Examples list](examples)
