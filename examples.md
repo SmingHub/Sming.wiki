@@ -9,7 +9,7 @@ Simple blink example. We will use Timer instead of loop because we want allow Wi
 [![ESP8266 Blink example](images/small/Blink.JPG)](images/Blink.JPG)
 
 ### Basic_WiFi
-WiFi control and scanning functionality
+WiFi network connection and scanning functionality. Software Access Point.
 
 ### Basic_ScannerI2C
 Classic Arduino I2C scanner with adaptations for Sming framework
