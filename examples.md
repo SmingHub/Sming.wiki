@@ -68,7 +68,7 @@ Minimal requirements: **ESP-03**
 More complex example of Internet of Things device. Can read humidity and temperature data from sensor and output it to screen with actual time. Time loaded directly from Google. Also with device can automaticly control any external load.
 
 [![ESP8266 MeteoControl IoT Device](images/small/MeteoControl_IoT_device_1.JPG)](images/MeteoControl_IoT_device_1.JPG)
-[![ESP8266 MeteoControl IoT Device](images/small/MeteoControl_IoT_device_2.JPG)](images/MeteoControl_IoT_device_2.JPG)
-
 [![ESP8266 MeteoControl IoT Device](images/small/MeteoControl_IoT_device_3.JPG)](images/MeteoControl_IoT_device_3.JPG)
+
+[![ESP8266 MeteoControl IoT Device](images/small/MeteoControl_IoT_device_2.JPG)](images/MeteoControl_IoT_device_2.JPG)
 [![ESP8266 MeteoControl IoT Device](images/small/MeteoControl_IoT_device_4.JPG)](images/MeteoControl_IoT_device_4.JPG)
