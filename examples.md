@@ -65,10 +65,23 @@ Minimal requirements: **ESP-03**
 [![ESP8266 ILI9163C TFT screen example](images/small/ILI9163C.JPG)](images/ILI9163C.JPG)
 
 ### MeteoControl
-More complex example of Internet of Things device. Can read humidity and temperature data from sensor and output it to screen with actual time. Time loaded directly from Google. Also with device can automaticly control any external load.
+More complex example of Internet of Things device. Can read humidity and temperature data from sensor and output it to screen with actual time. Time loaded directly from Google. Also with device can automatically control any external load.
+
+**Features:**
+* temperature
+* humidity
+* actual time from internet
+* build-in display
+* web control interface
+* automatically control external load
+* HTTP API for data reading & writing
+* initialization from internet at first run
 
 [![ESP8266 MeteoControl IoT Device](images/small/MeteoControl_IoT_device_1.JPG)](images/MeteoControl_IoT_device_1.JPG)
-[![ESP8266 MeteoControl IoT Device](images/small/MeteoControl_IoT_device_2.JPG)](images/MeteoControl_IoT_device_2.JPG)
-
 [![ESP8266 MeteoControl IoT Device](images/small/MeteoControl_IoT_device_3.JPG)](images/MeteoControl_IoT_device_3.JPG)
+
+[![ESP8266 MeteoControl IoT Device](images/small/MeteoControl_IoT_device_2.JPG)](images/MeteoControl_IoT_device_2.JPG)
 [![ESP8266 MeteoControl IoT Device](images/small/MeteoControl_IoT_device_4.JPG)](images/MeteoControl_IoT_device_4.JPG)
+
+
+[![ESP8266 MeteoControl IoT Device](images/small/MeteoControl_IoT_device_config.png)](images/MeteoControl_IoT_device_config.png)
