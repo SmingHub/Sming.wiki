@@ -41,7 +41,7 @@ ESP8266 HMC5883L sensor reader
 
 ### HttpClient_ThingSpeak
 Example of HttpClient and direct ESP8266 ThingSpeak data pushing
-
+[![ESP8266 ThingSpeak example](images/small/ThingSpeak.png)](images/ThingSpeak.png)
 ### HttpServer_Bootstrap
 ESP8266 embeded web server
 
