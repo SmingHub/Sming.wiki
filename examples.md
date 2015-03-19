@@ -9,10 +9,10 @@ Simple blink example. We will use Timer instead of loop because we want allow Wi
 [![ESP8266 Blink example](images/small/Blink.JPG)](images/Blink.JPG)
 
 ### Basic_WiFi
-WiFi control and scanning functionality
+WiFi network connection and scanning functionality. Software Access Point.
 
 ### Basic_ScannerI2C
-Classic I2C scanner adopted to Sming framework
+Classic Arduino I2C scanner with adaptations for Sming framework
 
 ### Humidity_DHT22
 ESP8266 DHT22 sensor reader
@@ -41,9 +41,12 @@ ESP8266 HMC5883L sensor reader
 
 ### HttpClient_ThingSpeak
 Example of HttpClient and direct ESP8266 ThingSpeak data pushing
+[![ESP8266 ThingSpeak example](images/small/ThingSpeak.png)](images/ThingSpeak.png)
 
 ### HttpServer_Bootstrap
 ESP8266 embeded web server
+
+At start ESP will download all requried files from remote server. All content, including JQuery and Bootstrap will be saved on device (and can work offline). Static files stored in GZIPed mode.
 
 ### Light_BH1750
 ESP8266 BH1750 sensor reader
@@ -83,5 +86,6 @@ More complex example of Internet of Things device. Can read humidity and tempera
 [![ESP8266 MeteoControl IoT Device](images/small/MeteoControl_IoT_device_2.JPG)](images/MeteoControl_IoT_device_2.JPG)
 [![ESP8266 MeteoControl IoT Device](images/small/MeteoControl_IoT_device_4.JPG)](images/MeteoControl_IoT_device_4.JPG)
 
+**How web interface looks like:**
 
 [![ESP8266 web server interface](images/small/MeteoControl_IoT_device_config.png)](images/MeteoControl_IoT_device_config.png)
