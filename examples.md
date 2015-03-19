@@ -84,4 +84,4 @@ More complex example of Internet of Things device. Can read humidity and tempera
 [![ESP8266 MeteoControl IoT Device](images/small/MeteoControl_IoT_device_4.JPG)](images/MeteoControl_IoT_device_4.JPG)
 
 
-[![ESP8266 MeteoControl IoT Device](images/small/MeteoControl_IoT_device_config.png)](images/MeteoControl_IoT_device_config.png)
+[![ESP8266 web server interface](images/small/MeteoControl_IoT_device_config.png)](images/MeteoControl_IoT_device_config.png)
