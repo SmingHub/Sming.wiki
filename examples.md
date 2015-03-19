@@ -12,7 +12,7 @@ Simple blink example. We will use Timer instead of loop because we want allow Wi
 WiFi control and scanning functionality
 
 ### Basic_ScannerI2C
-Classic I2C scanner adopted to Sming framework
+Classic Arduino I2C scanner with adaptations for Sming framework
 
 ### Humidity_DHT22
 ESP8266 DHT22 sensor reader
