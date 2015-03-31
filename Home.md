@@ -3,3 +3,4 @@
 
 ## Information
 [Examples list](examples)
+[Building on linux](build-linux)
