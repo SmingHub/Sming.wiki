@@ -2,5 +2,5 @@
 **Let's do smart things!**
 
 ## Information
-[Examples list](examples)
-[Building on linux](build-linux)
+* [Examples list](examples)
+* [Building on linux](build-linux)
