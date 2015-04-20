@@ -1,5 +1,6 @@
 You will need Sming 1.1 or newer to support cross-platform tools.
 You might want to use [sming-bootstrap](#).
+There is [precompiled esp-open-sdk](https://bintray.com/artifact/download/kireevco/generic/esp-open-sdk-linux-1.0.1.tar.gz) available.
 
 ## Install prerequisites
 ##### Ubuntu
@@ -14,12 +15,15 @@ mkdir -p /opt/
 cd /opt/
 ```
 
+Skip below this line if you used a precompiled version
+---
 ## Build esp-open-sdk
 ```
 git clone https://github.com/pfalcon/esp-open-sdk.git
 cd esp-open-sdk
 make STANDALONE=y # It will take a while...
 ```
+---
 
 ## Set ENV Variables (optional)
 export ESP_HOME="/opt/esp-open-sdk"
