@@ -1,5 +1,3 @@
-# Sming examples
-
 ### Basic_Serial
 Very basic example of UART communication. Sming allow you to work in Arduino-like style.
 
