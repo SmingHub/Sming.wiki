@@ -15,15 +15,12 @@ mkdir -p /opt/
 cd /opt/
 ```
 
-Skip below this line if you used a precompiled version
----
 ## Build esp-open-sdk
 ```
 git clone https://github.com/pfalcon/esp-open-sdk.git
 cd esp-open-sdk
 make STANDALONE=y # It will take a while...
 ```
----
 
 ## Set ENV Variables (optional)
 export ESP_HOME="/opt/esp-open-sdk"
