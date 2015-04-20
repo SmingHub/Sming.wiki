@@ -2,8 +2,8 @@
 **Let's do smart things!**
 
 ## Quick Start
-* [Linux](Linux-Quickstart)
 * [Windows](Windows-Quickstart)
+* [Linux](Linux-Quickstart)
 * [MacOS](MacOS-Quickstart)
 
 ## Information
