@@ -34,9 +34,9 @@ choco install sming.core -y
 # Run as Administrator
 choco install sming.examples -y
 ```
-
-## Open Eclipse and find *Basic_Blink* project
-
-## Build Eclipse project.
+## Build Basic_Blink
+1. Open Eclipse via "Sming Examples" Desktop link
+2. Find *Basic_Blink* project
+3. Build
 
 
