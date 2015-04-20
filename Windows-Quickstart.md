@@ -1,4 +1,5 @@
-Install Chocolatey first:
+1. Install Chocolatey first:
+(This is a package manger, like apt-get but for Windows.)
  
 ```powershell
 # Powershell - run as Administrator
@@ -6,11 +7,11 @@ Set-ExecutionPolicy RemoteSigned -force
 iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))
 ```
  
-Add a repository
+2. Add package repository
 ```
 choco sources add -name kireevco -source 'https://www.myget.org/F/kireevco-chocolatey/'
 ```
-Then install Sming 
+4. Then install Sming 
 ```powershell
 # Powershell - run as Administrator
 choco install sming -y
@@ -27,9 +28,14 @@ If for some reason you don't want Eclipse, UDK, mingw and Environment configured
 ```cmd
 choco install sming.core -y
 ```
- 
-Optionally install Sming Examples:
+
+5. Optionally install Sming Examples. This will download latest examples and create desktop shortcut to Eclipse with examples.
 ```powershell
 # Run as Administrator
 choco install sming.examples -y
 ```
+
+6. Open Eclipse and find *Basic_Blink* project
+7. Build Eclipse project.
+
+
