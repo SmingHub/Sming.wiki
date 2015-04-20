@@ -29,7 +29,8 @@ If for some reason you don't want Eclipse, UDK, mingw and Environment configured
 choco install sming.core -y
 ```
 
-## Optionally install Sming Examples. This will download latest examples and create desktop shortcut to Eclipse with examples.
+## Optionally install Sming Examples. 
+_This will download latest examples and create desktop shortcut to Eclipse with examples._
 ```powershell
 # Run as Administrator
 choco install sming.examples -y
