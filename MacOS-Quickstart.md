@@ -47,3 +47,5 @@ git clone https://github.com/anakod/Sming.git
 
 ## Build Basic_Blink
 1. Open Eclipse
+2. Import Basic_Blink
+3. Build
