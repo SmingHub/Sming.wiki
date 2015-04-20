@@ -36,6 +36,7 @@ git clone https://github.com/pfalcon/esp-open-sdk
 cd  esp-open-sdk
 make STANDALONE=y # It will take a while
 mv -r /Volumes/case-sensitive/esp-open-sdk /opt/esp-open-sdk
+```
 
 ## Get Sming Core:
 ```shell
