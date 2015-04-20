@@ -7,4 +7,4 @@
 * [MacOS](MacOS-Quickstart)
 
 ## Information
-* [Examples list](examples)
+* [Examples](Examples)
