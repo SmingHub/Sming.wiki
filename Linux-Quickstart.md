@@ -44,5 +44,5 @@ make
 ```
 
 ## Configuration
-_You might want to configure your project before building_ 
-Edit Makefile-user.mk
+You might want to configure your project before building.
+Edit **Makefile-user.mk**
