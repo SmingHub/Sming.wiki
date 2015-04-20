@@ -4,7 +4,7 @@ You might want to use [sming-bootstrap](#).
 ## Install prerequisites
 ##### Ubuntu
 ```shell
-sudo apt-get install make unrar autoconf automake libtool gcc g++ gperf flex bison texinfo gawk ncurses-dev libexpat-dev python sed
+sudo apt-get install make unrar autoconf automake libtool gcc g++ gperf flex bison texinfo gawk ncurses-dev libexpat-dev python sed python-serial srecord bc
 ```
 
 ## Prepare directory
