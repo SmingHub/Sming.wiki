@@ -1,10 +1,16 @@
 ## Prerequisites:
 _(You might already have it)_
-##### Install Homebrew
+
+##### Xcode command line tools
+```shell
+xcode-select --install
+```
+
+##### Homebrew
 ```shell
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
-##### Install Eclipse
+##### Eclipse
 ```
 brew install eclipse-cpp
 ```
