@@ -6,6 +6,11 @@ There is [precompiled esp-open-sdk](https://bintray.com/artifact/download/kireev
 ##### Ubuntu
 ```shell
 sudo apt-get install make unrar autoconf automake libtool gcc g++ gperf flex bison texinfo gawk ncurses-dev libexpat-dev python sed python-serial srecord bc
+
+# Install spiffy
+wget https://bintray.com/artifact/download/kireevco/generic/spiffy-linux-1.0.1.tar.gz
+tar -zxf spiffy-linux-1.0.1.tar.gz && sudo mv spiffy /usr/local/bin/
+sudo chmod +rx /usr/local/bin/spiffy
 ```
 
 ## Prepare directory
