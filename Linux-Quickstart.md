@@ -40,10 +40,9 @@ git clone https://github.com/anakod/Sming.git
 
 ## Build a 'Basic Blink' example:
 cd Sming/Basic_Blink
-
-# Edit Makefile-user.mk
-vim Makefile-user.mk
-
-# Build
 make
 ```
+
+## Configuration
+_You might want to configure your project before building_
+Edit Makefile-user.mk
