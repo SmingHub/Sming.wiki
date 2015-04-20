@@ -1,4 +1,4 @@
-## Install Chocolatey first:
+## Install Chocolatey
 (This is a package manger, like apt-get but for Windows.)
  
 ```powershell
@@ -11,13 +11,13 @@ iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.p
 ```
 choco sources add -name kireevco -source 'https://www.myget.org/F/kireevco-chocolatey/'
 ```
-## Then install Sming 
+## Install Sming
 ```powershell
 # Powershell - run as Administrator
 choco install sming -y
 ```
  
-It will install:
+_It will install automatically_
 - Java Runtime 8
 - Eclipse C/C++
 - Unofficial Espressif Development Kit for Windows
@@ -36,6 +36,7 @@ choco install sming.examples -y
 ```
 
 ## Open Eclipse and find *Basic_Blink* project
+
 ## Build Eclipse project.
 
 
