@@ -1,37 +1,44 @@
-# Sming on Linux
 You will need Sming 1.1 or newer to support cross-platform tools.
+You might want to use [sming-bootstrap](#).
 
-###Ubuntu
+## Install prerequisites
+##### Ubuntu
 ```shell
-# Install prerequisites
 sudo apt-get install make unrar autoconf automake libtool gcc g++ gperf flex bison texinfo gawk ncurses-dev libexpat-dev python sed
+```
 
-# Prepare directory (We recommend /opt/ but you can use anything you want)
+## Prepare directory
+_We recommend /opt/ but you can use anything you want_
+```
 mkdir -p /opt/
 cd /opt/
+```
+
+## Build esp-open-sdk
+```
 git clone https://github.com/pfalcon/esp-open-sdk.git
 cd esp-open-sdk
 make STANDALONE=y # It will take a while...
+```
 
-
-# Set ENV Variables (optional)
+## Set ENV Variables (optional)
 export ESP_HOME="/opt/esp-open-sdk"
 export SMING_HOME="/opt/sming/Sming"
 ```
 
-Get Sming Core:
+## Get Sming Core:
 ```shell
 cd /opt/
 git clone https://github.com/anakod/Sming.git
 ```
 
-Get Sming Examples
+## Get Sming Examples
 ```shell
 mkdir -p ~/dev/
 cd ~/dev
 git clone https://github.com/anakod/Sming.git
 
-# Let's build a 'Basic Blink' example:
+## Build a 'Basic Blink' example:
 cd Sming/Basic_Blink
 
 # Edit Makefile-user.mk
