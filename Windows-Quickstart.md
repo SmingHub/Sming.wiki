@@ -30,7 +30,7 @@ choco install sming.core -y
 ```
 
 ## Optionally install Sming Examples. 
-_This will download latest examples and create desktop shortcut to Eclipse with examples._
+_This will download latest examples and create desktop shortcut *Sming Examples*._
 ```powershell
 # Run as Administrator
 choco install sming.examples -y
