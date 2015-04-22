@@ -21,6 +21,7 @@ cd /opt/
 ```
 
 ## Build esp-open-sdk
+(Or ge [precompiled esp-open-sdk](https://bintray.com/artifact/download/kireevco/generic/esp-open-sdk-linux-1.0.1.tar.gz))
 ```
 git clone https://github.com/pfalcon/esp-open-sdk.git
 cd esp-open-sdk
