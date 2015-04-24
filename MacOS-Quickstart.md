@@ -35,6 +35,7 @@ cd /Volumes/case-sensitive
 git clone https://github.com/pfalcon/esp-open-sdk
 cd  esp-open-sdk
 make STANDALONE=y # It will take a while
+# Move your ESP Toolchain to /opt/esp-open-sdk
 mv -r /Volumes/case-sensitive/esp-open-sdk /opt/esp-open-sdk
 ```
 
@@ -42,6 +43,15 @@ mv -r /Volumes/case-sensitive/esp-open-sdk /opt/esp-open-sdk
 ```shell
 cd /opt/
 git clone https://github.com/anakod/Sming.git
+```
+
+## Configure Environment Variables
+(used by Make and Eclipse
+```
+print "export SMING_HOME=/opt/sming/Sming
+export ESP_HOME=/opt/esp-open-sdk" >> ~/.bash_profile
+
+source ~/.bash_profile
 ```
 
 ## Get Sming Examples
