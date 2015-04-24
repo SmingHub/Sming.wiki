@@ -40,4 +40,13 @@ choco install sming.examples -y
 2. Find *Basic_Blink* project
 3. Build
 
+## If you don't use Chocolatey
+We highly recommend using our Chocolatey package as it simplifies everything, but if you don't, make sure you configure your environment properly. Check out [Manual installation](#)
+
+#### Set Environment Variables
+This is required by make and Eclipse
+```
+SETX SMING_HOME c:\tools\Sming\Sming
+SETX ESP_HOME c:\Espressif
+```
 
