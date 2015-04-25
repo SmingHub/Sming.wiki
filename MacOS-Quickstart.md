@@ -48,10 +48,9 @@ git clone https://github.com/anakod/Sming.git
 ## Configure Environment Variables
 (used by Make and Eclipse
 ```
-print "export SMING_HOME=/opt/sming/Sming
-export ESP_HOME=/opt/esp-open-sdk" >> ~/.bash_profile
-
-source ~/.bash_profile
+/usr/libexec/PlistBuddy -c "Add :LSEnvironment:ESP_HOME string '/opt/esp-open-sdk'" /Applications/Eclipse/eclipse.app/Contents/Info.plist
+/usr/libexec/PlistBuddy -c "Add :LSEnvironment:SMING_HOME string '/opt/sming/Sming'" /Applications/Eclipse/eclipse.app/Contents/Info.plist
+/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -v -f /Applications/Eclipse/eclipse.app
 ```
 
 ## Get Sming Examples
