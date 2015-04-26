@@ -2,8 +2,11 @@
 _(You might already have it)_
 
 ##### Xcode command line tools
+_(Works with 6.2, not 6.3)_
 ```shell
-xcode-select --install
+cd ~/Downloads
+curl -L -o xcode-6.2-cmd-tools.pkg https://www.dropbox.com/s/1t7ux39sccxqfwx/xcode-6.2-cmd-tools.pkg\?dl\=0
+sudo installer -pkg ~/Downloads/xcode-6.2-cmd-tools.pkg -target /
 ```
 
 ##### Homebrew
@@ -11,6 +14,7 @@ xcode-select --install
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 ##### Eclipse
+_(Optional)_
 ```
 brew install eclipse-cpp
 ```
@@ -22,27 +26,19 @@ brew install binutils coreutils automake wget gawk libtool gettext gperf gnu-sed
 export PATH="/usr/local/opt/gnu-sed/libexec/gnubin:$PATH"
 ```
 
-## Create case-sensitive volume
-_esp-open-sdk (Crosstool-NG specifically) requires a case-sensitive volume_
-```shell
-sudo hdiutil create ~/Documents/case-sensitive.dmg -volname "case-sensitive" -size 10g -fs "Case-sensitive HFS+"
-sudo hdiutil mount ~/Documents/case-sensitive.dmg
-cd /Volumes/case-sensitive
+## Install prebuilt ESP Open SDK
 ```
-
-## Build ESP toolchain
-```shell
-git clone https://github.com/pfalcon/esp-open-sdk
-cd  esp-open-sdk
-make STANDALONE=y # It will take a while
-# Move your ESP Toolchain to /opt/esp-open-sdk
-mv -r /Volumes/case-sensitive/esp-open-sdk /opt/esp-open-sdk
+cd ~/
+curl -L -O https://bintray.com/artifact/download/kireevco/generic/esp-open-sdk-1.0.1_macos.tar.gz
+sudo tar -zxf esp-open-sdk-1.0.1_macos.tar.gz -C /opt/
+chmod -R 775 /opt/esp-open-sdk
 ```
+Or [build it yourself](https://github.com/pfalcon/esp-open-sdk#macos)
 
 ## Get Sming Core:
 ```shell
 cd /opt/
-git clone https://github.com/anakod/Sming.git
+sudo git clone https://github.com/anakod/Sming.git
 ```
 
 ## Configure Environment Variables
@@ -55,7 +51,6 @@ git clone https://github.com/anakod/Sming.git
 ```
 
 ## Get Sming Examples
-
 ```shell
 mkdir -p ~/dev
 cd ~/dev
