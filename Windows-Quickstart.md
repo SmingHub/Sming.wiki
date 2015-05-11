@@ -41,7 +41,7 @@ choco install sming.examples -y
 3. Build
 
 ## If you don't use Chocolatey
-We highly recommend using our Chocolatey package as it simplifies everything, but if you don't, make sure you configure your environment properly. Check out [Manual installation](#)
+We highly recommend using our Chocolatey package as it simplifies everything, but if you don't, make sure you configure your environment properly. Check out [Manual installation](https://github.com/anakod/Sming/wiki/Windows---Manual-Installation)
 
 ##### Set Environment Variables (requires Eclipse/cmd restart)
 
