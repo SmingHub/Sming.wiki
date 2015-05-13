@@ -28,7 +28,7 @@ cd esp-open-sdk
 make STANDALONE=y # It will take a while...
 ```
 
-## Set ENV Variables (optional)
+## Set ENV Variables
 export ESP_HOME="/opt/esp-open-sdk"
 export SMING_HOME="/opt/sming/Sming"
 ```
