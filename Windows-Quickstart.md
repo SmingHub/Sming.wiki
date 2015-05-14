@@ -1,7 +1,7 @@
 ## Install Chocolatey
 This is a package manger, like apt-get but for Windows. Offical website: https://chocolatey.org
  
-Open an administrative **cmd.exe** command prompt and paste the text from the box below and press enter:
+Open an *administrative* **cmd.exe** command prompt and paste the text from the box below and press enter:
 ```powershell
 @powershell -NoProfile -ExecutionPolicy unrestricted -Command "iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))" && SET PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin
 ```
