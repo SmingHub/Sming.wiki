@@ -1,10 +1,9 @@
 ## Install Chocolatey
-(This is a package manger, like apt-get but for Windows.)
+This is a package manger, like apt-get but for Windows.
  
+Open an administrative **cmd.exe** command prompt and paste the text from the box below and press enter:
 ```powershell
-# Powershell - run as Administrator
-Set-ExecutionPolicy RemoteSigned -force
-iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))
+@powershell -NoProfile -ExecutionPolicy unrestricted -Command "iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))" && SET PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin
 ```
  
 ## Add package repository
