@@ -10,7 +10,7 @@ _Please consider using a simple way of installing Sming via [Chocolatey](https:/
 8. In Eclipse, select File -> Import -> General -> Existing Project into Workspace, in the line Select root directory, select the directory C:\Espressif\examples and import work projects.
 Further, the right to select the Make Target project, such as hello-world and run the target All the assembly, while in the console window should display the progress of the build. To select the target firmware flash.
 
-Create directory link for compatibility build:
+Create directory link for compatibility building (with admin permissions):
 
 `MkLink /d C:\Espressif\sdk C:\Espressif\ESP8266_SDK`
 
