@@ -16,7 +16,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 ##### Eclipse
 _(Optional)_
 ```
-brew install eclipse-cpp
+brew install Caskroom/cask/eclipse-cpp
 ```
 
 ## Install build toolchain
