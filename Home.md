@@ -1,5 +1,5 @@
 # Sming
-**Let's do smart things!**
+**Let's do smart things!!!**
 
 ## Quick Start
 * [Windows](Windows-Quickstart)
