@@ -68,3 +68,5 @@ And finally do
     doxygen
 
 Generated html where in Sming-wiki dir. Now you can push changes from dir Sming-wiki and Whola - you have site http://[yournick].github.io/Sming/
+
+More details: https://help.github.com/articles/creating-project-pages-manually/
