@@ -1,4 +1,4 @@
-**Documenting code**
+## Documenting code
 
 The fullest comment block for our wiki looks like this one
 
@@ -22,7 +22,12 @@ The fullest comment block for our wiki looks like this one
     void method_or_function_name () {
     }
 
-It would be great to use some snipets to create thus comments cos typing whole block is terrible
+To create block this automaticaly:
+* *Preferences->C/C++->Editor->Documentation tool comments->Workspace default: select Doxygen*
+* Type `/**` above target function
+* Press Enter
+
+##  Groups
 This block should be before function/method code. To group files or classes use tags 
 
     \defgroup [groupnick] [froup description] 
@@ -45,7 +50,7 @@ There is lots of other tags and methods, but I hope above tags should be enough
 ----------
 
 
-**Doxygen generation and Github wiki page**
+## Doxygen generation and Github wiki page
 
 Now we need to generate html pages and put to wiki. First we create wiki on github
 
