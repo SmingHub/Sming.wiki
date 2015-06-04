@@ -22,7 +22,7 @@ The fullest comment block for our wiki looks like this one
     void method_or_function_name () {
     }
 
-To create block this automaticaly:
+To create block this automaticaly(for Eclipse):
 * *Preferences->C/C++->Editor->Documentation tool comments->Workspace default: select Doxygen*
 * Type `/**` above target function
 * Press Enter
