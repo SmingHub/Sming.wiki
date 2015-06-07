@@ -29,8 +29,8 @@ make STANDALONE=y # It will take a while...
 ```
 
 ## Set ENV Variables
-export ESP_HOME="/opt/esp-open-sdk"
-export SMING_HOME="/opt/sming/Sming"
+export ESP_HOME="/opt/esp-open-sdk";
+export SMING_HOME="/opt/Sming"
 ```
 
 ## Get Sming Core:
