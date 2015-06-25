@@ -13,7 +13,7 @@ choco sources add -name kireevco -source 'https://www.myget.org/F/kireevco-choco
 ## Install Sming
 ```powershell
 # Powershell - run as Administrator
-choco install sming -y
+choco install sming -y -source 'https://www.myget.org/F/kireevco-chocolatey/
 ```
  
 _It will install automatically_
@@ -32,7 +32,7 @@ choco install sming.core -y
 _This will download latest examples and create desktop shortcut *Sming Examples*._
 ```powershell
 # Run as Administrator
-choco install sming.examples -y
+choco install sming.examples -y -source 'https://www.myget.org/F/kireevco-chocolatey/
 ```
 ## Build Basic_Blink
 1. Open Eclipse via "Sming Examples" Desktop link
