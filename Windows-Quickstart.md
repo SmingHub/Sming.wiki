@@ -14,7 +14,7 @@ choco sources add -name kireevco --source 'https://www.myget.org/F/kireevco-choc
 ## Install Sming
 ```powershell
 # Powershell - run as Administrator
-choco install sming -y --source 'https://www.myget.org/F/kireevco-chocolatey/
+choco install sming -y --source 'https://www.myget.org/F/kireevco-chocolatey/'
 ```
  
 _It will install automatically_
