@@ -9,12 +9,12 @@ Open an *administrative* **cmd.exe** command prompt and paste the text from the 
  
 ## Add package repository
 ```
-choco sources add -name kireevco --source 'https://www.myget.org/F/kireevco-chocolatey/'
+choco sources add -name kireevco -source 'https://www.myget.org/F/kireevco-chocolatey/'
 ```
 ## Install Sming
 ```powershell
 # Powershell - run as Administrator
-choco install sming -y --source 'https://www.myget.org/F/kireevco-chocolatey/'
+choco install sming -y -source 'https://www.myget.org/F/kireevco-chocolatey/'
 ```
  
 _It will install automatically_
@@ -26,7 +26,7 @@ _It will install automatically_
  
 If for some reason you don't want Eclipse, UDK, mingw and Environment configured just run:
 ```cmd
-choco install sming.core -y
+choco install sming.core -y -source 'https://www.myget.org/F/kireevco-chocolatey/'
 ```
 
 ## Optionally install Sming Examples. 
