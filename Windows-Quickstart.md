@@ -19,8 +19,8 @@ choco install sming -y -source 'https://www.myget.org/F/kireevco-chocolatey/'
 
 _It will install automatically_
 - Java Runtime 8
-- [Eclipse C/C++](https://github.com/kireevco/chocolatey-packages/blob/master/manual/esp8266-udk/tools/chocolateyInstall.ps1)
-- Unofficial Espressif Development Kit for Windows
+- [Eclipse C/C++](https://github.com/kireevco/chocolatey-packages/blob/master/manual/eclipse-cpp/tools/chocolateyInstall.ps1)
+- [Unofficial Espressif Development Kit for Windows](https://github.com/kireevco/chocolatey-packages/blob/master/manual/esp8266-udk/tools/chocolateyInstall.ps1)
 - [Mingw & required packages](https://github.com/kireevco/chocolatey-packages/blob/master/manual/sming/tools/chocolateyInstall.ps1)
 - [Latest stable version of Sming](https://github.com/kireevco/chocolatey-packages/blob/master/manual/sming.core/tools/chocolateyInstall.ps1)
 - [Spiffy](https://github.com/kireevco/chocolatey-packages/blob/master/manual/spiffy/tools/chocolateyInstall.ps1)
