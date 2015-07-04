@@ -27,7 +27,7 @@ C:\MinGW\bin\mingw-get install "msys-make"
 
 ## 2. Set Environment Variables (requires Eclipse/cmd restart)
 
-Windows System **PATH** variable should contain a path to mingw\bin and mingw\msys\1.0\bin:
+Windows System **PATH** variable should contain a path to `c:\mingw\bin` and `c:\mingw\msys\1.0\bin`:
 
 _Make sure it is in this exact order. This step is also required for some old sming installations._
 ```
