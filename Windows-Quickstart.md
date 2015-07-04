@@ -30,6 +30,19 @@ If for some reason you don't want Eclipse, UDK, mingw and Environment configured
 choco install sming.core -y -source 'https://www.myget.org/F/kireevco-chocolatey/'
 ```
 
+## Install Sming Examples (optional)
+_This will download latest examples and create desktop shortcut *Sming Examples*._
+```powershell
+# Run as Administrator
+choco install sming.examples -y -source 'https://www.myget.org/F/kireevco-chocolatey/
+```
+
+## Build Basic_Blink
+1. Open Eclipse via "Sming Examples" Desktop link
+2. Find *Basic_Blink* project
+3. Build
+
+---
 ## Update Sming
 Sming is very dynamic and updates are usually announced in gitter.
 ```powershell
@@ -41,17 +54,6 @@ In case something is broken, this will overwrite current sming installation.
 ```powershell
 choco install sming -y -force -source 'https://www.myget.org/F/kireevco-chocolatey/'
 ```
-
-## Optionally install Sming Examples. 
-_This will download latest examples and create desktop shortcut *Sming Examples*._
-```powershell
-# Run as Administrator
-choco install sming.examples -y -source 'https://www.myget.org/F/kireevco-chocolatey/
-```
-## Build Basic_Blink
-1. Open Eclipse via "Sming Examples" Desktop link
-2. Find *Basic_Blink* project
-3. Build
 
 ## If you don't use Chocolatey
 We highly recommend using our Chocolatey package as it simplifies everything, but if you don't, make sure you configure your environment properly. Check out [Manual installation](https://github.com/anakod/Sming/wiki/Windows---Manual-Installation)
