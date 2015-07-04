@@ -26,19 +26,19 @@ _It will install automatically_
 - [Spiffy](https://github.com/kireevco/chocolatey-packages/blob/master/manual/spiffy/tools/chocolateyInstall.ps1)
  
 If for some reason you don't want Eclipse, UDK, mingw and Environment configured just run:
-```cmd
+```powershell
 choco install sming.core -y -source 'https://www.myget.org/F/kireevco-chocolatey/'
 ```
 
 ## Update Sming
 Sming is very dynamic and updates are usually announced in gitter.
-```
+```powershell
 choco update sming-y -source 'https://www.myget.org/F/kireevco-chocolatey/'
 ```
 
 ## Force reinstall Sming
 In case something is broken, this will overwrite current sming installation.
-```
+```powershell
 choco install sming-y -force -source 'https://www.myget.org/F/kireevco-chocolatey/'
 ```
 
