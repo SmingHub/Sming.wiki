@@ -22,7 +22,7 @@ C:\MinGW\bin\mingw-get install "msys-make"
 
 ### Create directory link for compatibility building (with admin permissions)
 
-`mklink /d C:\Espressif\sdk C:\Espressif\ESP8266_SDK`
+`mklink /d c:\Espressif\sdk c:\Espressif\ESP8266_SDK`
 
 
 ## 2. Set Environment Variables (requires Eclipse/cmd restart)
