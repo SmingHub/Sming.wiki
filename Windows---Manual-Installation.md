@@ -1,36 +1,47 @@
-_Please consider using a simple way of installing Sming via [Chocolatey](https://github.com/anakod/Sming/wiki/Windows-Quickstart). If not, please make sure the following steps are taken:_
+# Sming Manual Installation
+This is a __DEPRECATED__ way of installing Sming. It will not be supported in the next versions.
 
-##### 1. Install Unofficial Development Kit
+_Please consider using a simple way of installing Sming via [Chocolatey](https://github.com/anakod/Sming/wiki/Windows-Quickstart). Package sources are  available as well_
+
+_If you still want to install it manually, please make sure the following steps are taken:_
+
+## 1. Install Unofficial Development Kit
 1. Install [Universial Development Kit](http://programs74.ru/get.php?file=EspressifESP8266DevKit).
 2. Install [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 3. Install [Eclipse Luna](http://eclipse.org/downloads/packages/eclipse-ide-cc-developers/lunasr2). Unpack the archive to ```c:\Eclipse```
-4. Install [MingGW](http://sourceforge.net/projects/mingw/files/Installer/). Run mingw-get-setup.exe. Add install support for the graphical user interface.
+4. Install [MingGW](http://sourceforge.net/projects/mingw/files/Installer/). Run mingw-get-setup.exe. Add install support for the graphical user interface. Install to `c:\MinGW`.
 5. Install [additional modules for MinGW](http://programs74.ru/get.php?file=EspressifESP8266DevKitAddon). Run ```install-mingw-package.bat```
 6. Start the Eclipse Luna from the directory c:\Eclipse\eclipse.exe
 8. In Eclipse, select File -> Import -> General -> Existing Project into Workspace, in the line Select root directory, select the directory C:\Espressif\examples and import work projects.
 Further, the right to select the Make Target project, such as hello-world and run the target All the assembly, while in the console window should display the progress of the build. To select the target firmware flash.
 
-Create directory link for compatibility building (with admin permissions):
+### Install additional mingw packages
+```
+C:\MinGW\bin\mingw-get install "msys-make"
+```
 
-`MkLink /d C:\Espressif\sdk C:\Espressif\ESP8266_SDK`
+### Create directory link for compatibility building (with admin permissions)
 
-##### 2. Set Environment Variables (requires Eclipse/cmd restart)
+`mklink /d C:\Espressif\sdk C:\Espressif\ESP8266_SDK`
+
+
+## 2. Set Environment Variables (requires Eclipse/cmd restart)
 
 Windows System **PATH** variable should contain a path to mingw64\bin and mingw64\msys\1.0\bin:
 
 _Make sure it is in this exact order. This step is also required for some old sming installations._
 ```
-SETX PATH /M C:\tools\mingw64\bin;C:\tools\mingw64\msys\1.0\bin;%PATH%
+SETX PATH /M C:\mingw\bin;C:\mingw\msys\1.0\bin;%PATH%
 ```
 
-##### 3. Make sure to set SMING_HOME and ESP_HOME environment variables:
+## 3. Make sure to set SMING_HOME and ESP_HOME environment variables
 ```
 SETX SMING_HOME c:\tools\Sming\Sming
 SETX ESP_HOME c:\Espressif
 ```
-_Please make sure there are no trailing slashes at the end of both paths._
+### _Please make sure there are no trailing slashes at the end of both paths!_
 
-##### Eclipse IDE variables
+## Eclipse IDE variables
 You can manually add variables into Eclipse IDE: Window > Preferences -> C/C++ > Build > Environment
 
 _It won't be accessible outside Eclipse IDE_
