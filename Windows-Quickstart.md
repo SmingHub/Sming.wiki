@@ -30,6 +30,18 @@ If for some reason you don't want Eclipse, UDK, mingw and Environment configured
 choco install sming.core -y -source 'https://www.myget.org/F/kireevco-chocolatey/'
 ```
 
+## Update Sming
+Sming is very dynamic and updates are usually announced in gitter.
+```
+choco update sming-y -source 'https://www.myget.org/F/kireevco-chocolatey/'
+```
+
+## Force reinstall Sming
+In case something is broken, this will overwrite current sming installation.
+```
+choco install sming-y -force -source 'https://www.myget.org/F/kireevco-chocolatey/'
+```
+
 ## Optionally install Sming Examples. 
 _This will download latest examples and create desktop shortcut *Sming Examples*._
 ```powershell
