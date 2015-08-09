@@ -7,6 +7,7 @@ echo %SMING_HOME%
 echo %ESP_HOME%
 dir %SMING_HOME%
 dir %ESP_HOME%
+where make
 ```
 
 ## Common solutions:
