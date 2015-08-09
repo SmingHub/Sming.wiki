@@ -8,3 +8,7 @@ echo %ESP_HOME%
 dir %SMING_HOME%
 dir %ESP_HOME%
 ```
+
+## Common solutions:
+- `SMING_HOME` should be set to `c:\tools\sming\Sming`, using `\` but without `\` at the end.
+- `ESP_HOME` should be set to `c:\Espressif`, using `\` but without `\` at the end.
