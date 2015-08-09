@@ -3,6 +3,7 @@ Please make sure to provide all required information when posting issues. Here's
 
 Start `cmd.exe` and provide output of the following commands:
 ```
+echo %PATH%
 echo %SMING_HOME%
 echo %ESP_HOME%
 dir %SMING_HOME%
