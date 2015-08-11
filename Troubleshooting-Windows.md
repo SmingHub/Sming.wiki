@@ -14,3 +14,4 @@ where make
 ## Common solutions:
 - `SMING_HOME` should be set to `c:\tools\sming\Sming`, using `\` but without `\` at the end.
 - `ESP_HOME` should be set to `c:\Espressif`, using `\` but without `\` at the end.
+- MinGW paths should be at the start of PATH environment variable (before other items).
