@@ -19,19 +19,6 @@ _(Optional)_
 brew install Caskroom/cask/eclipse-cpp
 ```
 
-##### Install SPIFFY
-If you want to use the SPIFF file system (required for most web server examples), you need to install SPIFFY.  For OSX, the easiest way to do this is as follows:
-
-```shell
-cd <any working dir>
-git clone https://github.com/alonewolfx2/spiffy.git
-cd spiffy
-mkdir build
-make
-sudo cp build/spiffy /usr/bin/
-sudo chmod ugo+x /usr/bin/spiffy
-```
-
 ## Install build toolchain
 ```shell 
 brew tap homebrew/dupes
@@ -60,6 +47,19 @@ _(used by Make and Eclipse - make sure to quit Eclipse first)_
 /usr/libexec/PlistBuddy -c "Add :LSEnvironment:ESP_HOME string '/opt/esp-open-sdk'" /Applications/Eclipse/eclipse.app/Contents/Info.plist
 /usr/libexec/PlistBuddy -c "Add :LSEnvironment:SMING_HOME string '/opt/sming/Sming'" /Applications/Eclipse/eclipse.app/Contents/Info.plist
 /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -v -f /Applications/Eclipse/eclipse.app
+```
+
+## Install SPIFFY
+If you want to use the SPIFF file system (required for most web server examples), you need to install SPIFFY.  For OSX, the easiest way to do this is as follows:
+
+```shell
+cd <any working dir>
+git clone https://github.com/alonewolfx2/spiffy.git
+cd spiffy
+mkdir build
+make
+sudo cp build/spiffy /usr/bin/
+sudo chmod ugo+x /usr/bin/spiffy
 ```
 
 ## Get Sming Examples
