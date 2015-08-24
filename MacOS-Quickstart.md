@@ -19,6 +19,19 @@ _(Optional)_
 brew install Caskroom/cask/eclipse-cpp
 ```
 
+##### Install SPIFFY
+If you want to use the SPIFF file system (required for most web server examples), you need to install SPIFFY.  For OSX, the easiest way to do this is as follows:
+
+```shell
+cd <any working dir>
+git clone https://github.com/alonewolfx2/spiffy.git
+cd spiffy
+mkdir build
+make
+sudo cp build/spiffy /usr/bin/
+sudo chmod ugo+x /usr/bin/spiffy
+```
+
 ## Install build toolchain
 ```shell 
 brew tap homebrew/dupes
