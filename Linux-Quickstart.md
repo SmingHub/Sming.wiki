@@ -12,7 +12,7 @@ wget https://bintray.com/artifact/download/kireevco/generic/spiffy-linux-1.0.1.t
 tar -zxf spiffy-linux-1.0.1.tar.gz && sudo mv spiffy /usr/local/bin/
 sudo chmod +rx /usr/local/bin/spiffy
 ```
-
+You can also build Spiffy from [source](https://github.com/xlfe/spiffy).
 ## Prepare directory
 _We recommend /opt/ but you can use anything you want_
 ```
@@ -29,6 +29,7 @@ make STANDALONE=y # It will take a while...
 ```
 
 ## Set ENV Variables
+```shell
 export ESP_HOME="/opt/esp-open-sdk";
 export SMING_HOME="/opt/Sming/Sming"
 ```
