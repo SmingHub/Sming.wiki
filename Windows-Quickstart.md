@@ -34,7 +34,7 @@ choco install sming.core -y -source 'https://www.myget.org/F/kireevco-chocolatey
 _This will download latest examples and create desktop shortcut *Sming Examples*._
 ```powershell
 # Run as Administrator
-choco install sming.examples -y -source 'https://www.myget.org/F/kireevco-chocolatey/
+choco install sming.examples -y -source 'https://www.myget.org/F/kireevco-chocolatey/'
 ```
 ### Configuration
 You might want to configure your project before building. Edit Makefile-user.mk  to the proper values
