@@ -49,7 +49,7 @@ You might want to configure your project before building. Edit Makefile-user.mk 
 ## Update Sming
 Sming is very dynamic and updates are usually announced in gitter.
 ```powershell
-choco update sming -y -source 'https://www.myget.org/F/kireevco-chocolatey/'
+choco upgrade sming -y -source 'https://www.myget.org/F/kireevco-chocolatey/'
 ```
 
 ## Force Reinstall Sming
