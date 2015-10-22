@@ -54,3 +54,9 @@ make
 ## Configuration
 You might want to configure your project before building.
 Edit **Makefile-user.mk**
+
+## Build Sming Library
+```shell
+cd SMING_HOME
+make
+```
