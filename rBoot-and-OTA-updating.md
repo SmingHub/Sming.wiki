@@ -88,6 +88,7 @@ if (slot == 0) {
 The addition of 0x40200000 is due to a Sming quirk, just ignore it.
 
 **Over-the-air (OTA) updates**
+
 Add the following code:
 ```c
 rBootHttpUpdate* otaUpdater = 0;
