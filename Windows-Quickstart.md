@@ -39,6 +39,10 @@ choco install sming.examples -y -source 'https://www.myget.org/F/kireevco-chocol
 ### Configuration
 You might want to configure your project before building. Edit Makefile-user.mk  to the proper values
 
+## Build Sming Libarary 
+1. Open Eclipse 
+2. Find *SmingFramework* project
+3. Build
 
 ## Build Basic_Blink
 1. Open Eclipse via "Sming Examples" Desktop link
