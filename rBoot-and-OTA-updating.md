@@ -58,6 +58,7 @@ DISABLE_SPIFFS  = 1
 
 * The options above are perfect for a 4mb flash, if this is what you have (e.g. an esp-12) you don't need to do anything else. Otherwise see information below about configuration.
 * Run `make` as normal, rBoot and your app rom will both be built for you.
+* Running `make flash` will flash rBoot and the first rom slot.
 
 **Configuring for two rom mode**
 
