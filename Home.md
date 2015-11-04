@@ -14,4 +14,4 @@
 ## Troubleshooting
 * [Windows](Troubleshooting-Windows)
 
-Check _[User questions](https://github.com/SmingHub/Sming/labels/question)_ before posting a github issues. Maybe someone else had a similar issue!
+Check _[User questions](https://github.com/SmingHub/Sming/issues?q=label%3Aquestion+is%3Aall)_ before posting a github issues. Maybe someone else had a similar issue!
