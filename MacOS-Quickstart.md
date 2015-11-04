@@ -29,7 +29,7 @@ export PATH="/usr/local/opt/gnu-sed/libexec/gnubin:$PATH"
 ## Install prebuilt ESP Open SDK
 ```
 cd ~/
-curl -L -O https://bintray.com/artifact/download/kireevco/generic/esp-open-sdk-1.2-macos-x86_64.tar.gz
+curl -L -O https://bintray.com/artifact/download/kireevco/generic/esp-open-sdk-1.3.0-macos-x86_64.tar.gz
 sudo tar -zxf esp-open-sdk-1.2-macos-x86_64.tar.gz -C /opt/
 sudo chmod -R 775 /opt/esp-open-sdk
 ```
