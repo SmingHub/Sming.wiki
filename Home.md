@@ -12,5 +12,5 @@
 * [rBoot and OTA updates](rBoot-and-OTA-updating)
 
 ## Troubleshooting
-Before posting a github issues review previous _[user questions](https://github.com/SmingHub/Sming/labels/question)_ - maybe someone else had a similar issue!
 * [Windows](Troubleshooting-Windows)
+Before posting a github issues review previous _[user questions](https://github.com/SmingHub/Sming/labels/question)_ - maybe someone else had a similar issue!
