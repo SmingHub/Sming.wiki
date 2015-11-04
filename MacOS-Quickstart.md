@@ -2,11 +2,8 @@
 _(You might already have it)_
 
 ##### Xcode command line tools
-_(Works with 6.2, not 6.3)_
 ```shell
-cd ~/Downloads
-curl -L -o xcode-6.2-cmd-tools.pkg https://www.dropbox.com/s/1t7ux39sccxqfwx/xcode-6.2-cmd-tools.pkg\?dl\=0
-sudo installer -pkg ~/Downloads/xcode-6.2-cmd-tools.pkg -target /
+xcode-select --install
 ```
 
 ##### Homebrew
