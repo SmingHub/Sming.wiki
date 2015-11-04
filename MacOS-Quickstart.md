@@ -35,35 +35,23 @@ Or [build it yourself](https://github.com/pfalcon/esp-open-sdk#macos)
 ## Get Sming Core:
 ```shell
 cd /opt/
-sudo git clone https://github.com/anakod/Sming.git
+sudo git clone https://github.com/SmingHub/Sming.git
 ```
 
 ## Configure Environment Variables
 _(used by Make and Eclipse - make sure to quit Eclipse first)_
 ```
-/usr/libexec/PlistBuddy -c "Add :LSEnvironment:ESP_HOME string '/opt/esp-open-sdk'" /Applications/Eclipse/eclipse.app/Contents/Info.plist
-/usr/libexec/PlistBuddy -c "Add :LSEnvironment:SMING_HOME string '/opt/sming/Sming'" /Applications/Eclipse/eclipse.app/Contents/Info.plist
-/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -v -f /Applications/Eclipse/eclipse.app
-```
-
-## Install SPIFFY
-If you want to use the SPIFF file system (required for most web server examples), you need to install SPIFFY.  For OSX, the easiest way to do this is as follows:
-
-```shell
-cd <any working dir>
-git clone https://github.com/alonewolfx2/spiffy.git
-cd spiffy
-mkdir build
-make
-sudo cp build/spiffy /usr/bin/
-sudo chmod ugo+x /usr/bin/spiffy
+sudo /usr/libexec/PlistBuddy -c "Add :LSEnvironment:ESP_HOME string '/opt/esp-open-sdk'" /Applications/Eclipse/eclipse.app/Contents/Info.plist
+sudo /usr/libexec/PlistBuddy -c "Add :LSEnvironment:SMING_HOME string '/opt/sming/Sming'" /Applications/Eclipse/eclipse.app/Contents/Info.plist
+sudo /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -v -f /Applications/Eclipse/eclipse.app
 ```
 
 ## Get Sming Examples
+(Currently nor required - it is a part of Core)
 ```shell
 mkdir -p ~/dev
 cd ~/dev
-git clone https://github.com/anakod/Sming.git
+git clone https://github.com/SmingHub/Sming.git
 ```
 
 ## Build Basic_Blink
