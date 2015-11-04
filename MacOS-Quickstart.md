@@ -40,6 +40,8 @@ sudo git clone https://github.com/SmingHub/Sming.git
 
 ## Configure Environment Variables
 _(used by Make and Eclipse - make sure to quit Eclipse first)_
+
+If you installed manually, substitute `/Applications/Eclipse/eclipse.app` to `/opt/homebrew-cask/Caskroom/eclipse-cpp/4.5.1/Eclipse.app`
 ```
 sudo /usr/libexec/PlistBuddy -c "Add :LSEnvironment:ESP_HOME string '/opt/esp-open-sdk'" /Applications/Eclipse/eclipse.app/Contents/Info.plist
 sudo /usr/libexec/PlistBuddy -c "Add :LSEnvironment:SMING_HOME string '/opt/sming/Sming'" /Applications/Eclipse/eclipse.app/Contents/Info.plist
