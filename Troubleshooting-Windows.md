@@ -1,8 +1,7 @@
 If something goes wrong - don't worry, community will be able to help you out.
-Please make sure to provide all required information when posting issues. Here's the minimum that you will need to get:
+Before posting a github issues review previous [user questions](https://github.com/SmingHub/Sming/labels/question) - Maybe your issue was already solved!
 
-Review previous [user questions](https://github.com/SmingHub/Sming/labels/question)
-
+If nothing found, please make sure to provide all required information when posting issues. Here's the minimum that you will need to get:
 Start `cmd.exe` and provide output of the following commands:
 ```
 echo %PATH%
