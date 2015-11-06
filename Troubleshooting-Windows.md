@@ -19,7 +19,7 @@ c:/espressif/xtensa-lx106-elf/bin/../lib/gcc/xtensa-lx106-elf/5.1.0/../../../../
 collect2.exe: error: ld returned 1 exit status
 make: * [out/build/app.out] Error 1
 ```
-Check how to [(re)build SmingFramework](https://github.com/SmingHub/Sming/wiki/Windows-Quickstart#build-sming-libarary)
+Try [(re)building SmingFramework](https://github.com/SmingHub/Sming/wiki/Windows-Quickstart#build-sming-libarary)
 
 ## Common issues & solutions:
 - `SMING_HOME` should be set to `c:\tools\sming\Sming`, with `\` as a path separator, and NO backslash `\` at the end.
