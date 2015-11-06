@@ -12,8 +12,19 @@ dir %ESP_HOME%
 where make
 ```
 
-## Common solutions:
+## Issue _cannot find -lsming_
+_This means that you haven't built SmingFramework._
+```
+c:/espressif/xtensa-lx106-elf/bin/../lib/gcc/xtensa-lx106-elf/5.1.0/../../../../xtensa-lx106-elf/bin/ld.exe: cannot find -lsming
+collect2.exe: error: ld returned 1 exit status
+make: * [out/build/app.out] Error 1
+```
+Check how to [(re)build SmingFramework](https://github.com/SmingHub/Sming/wiki/Windows-Quickstart#build-sming-libarary)
+
+## Common issues & solutions:
 - `SMING_HOME` should be set to `c:\tools\sming\Sming`, with `\` as a path separator, and NO backslash `\` at the end.
 - `ESP_HOME` should be set to `c:\Espressif`, using `\`  as a path separator, and NO backslash `\` at the end.
 - MinGW paths should be at the start of PATH environment variable (before other items).
 - If you update your sming-core source  don't forget to do `cd c:\tools\sming\Sming && make clean && make`
+
+## Issue 
