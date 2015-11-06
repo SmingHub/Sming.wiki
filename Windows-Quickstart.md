@@ -44,6 +44,13 @@ You might want to configure your project before building. Edit Makefile-user.mk 
 2. Find *SmingFramework* project
 3. Build
 
+or
+
+```
+cd c:\tools\sming.core\Sming
+make
+```
+
 ## Build Basic_Blink
 1. Open Eclipse via "Sming Examples" Desktop link
 2. Find *Basic_Blink* project
