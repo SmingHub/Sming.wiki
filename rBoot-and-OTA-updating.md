@@ -149,4 +149,4 @@ void OtaUpdate() {
 	otaUpdater->start();
 }
 ```
-You will need to define `ROM_0_URL`, `ROM_0_URL` and `SPIFFS_URL` with http urls for the files to download.
+You will need to define `ROM_0_URL`, `ROM_1_URL` and `SPIFFS_URL` with http urls for the files to download.
