@@ -57,6 +57,6 @@ Edit **Makefile-user.mk**
 
 ## Build Sming Library
 ```shell
-cd SMING_HOME
+cd $SMING_HOME
 make
 ```
