@@ -22,7 +22,7 @@ brew tap homebrew/dupes
 brew install binutils coreutils automake wget gawk libtool gettext gperf gnu-sed --with-default-names grep
 export PATH="/usr/local/opt/gnu-sed/libexec/gnubin:$PATH"
 ```
-
+https://github.com/SmingHub/Sming.wiki.git
 ## Install prebuilt ESP Open SDK
 ```
 cd ~/
@@ -30,7 +30,7 @@ curl -L -O https://bintray.com/artifact/download/kireevco/generic/esp-open-sdk-1
 sudo tar -zxf esp-open-sdk-1.3.0-macos-x86_64.tar.gz -C /opt/
 sudo chmod -R 775 /opt/esp-open-sdk
 ```
-Or [build it yourself](https://github.com/pfalcon/esp-open-sdk#macos)
+You can also build it yourself [with Homebrew](https://github.com/pfalcon/esp-open-sdk#macos) or [with MacPorts](http://www.esp8266.com/wiki/doku.php?id=setup-osx-compiler-esp8266).
 
 ## Get Sming Core:
 ```shell
