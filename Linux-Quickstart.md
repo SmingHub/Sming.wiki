@@ -6,13 +6,7 @@ There is [precompiled esp-open-sdk](https://bintray.com/artifact/download/kireev
 ##### Ubuntu
 ```shell
 sudo apt-get install make unrar autoconf automake libtool libtool-bin gcc g++ gperf flex bison texinfo gawk ncurses-dev libexpat-dev python sed python-serial srecord bc
-
-# Install spiffy
-wget https://bintray.com/artifact/download/kireevco/generic/spiffy-linux-1.0.1.tar.gz
-tar -zxf spiffy-linux-1.0.1.tar.gz && sudo mv spiffy /usr/local/bin/
-sudo chmod +rx /usr/local/bin/spiffy
 ```
-You can also build Spiffy from [source](https://github.com/xlfe/spiffy).
 ## Prepare directory
 _We recommend /opt/ but you can use anything you want_
 ```
@@ -34,19 +28,22 @@ export ESP_HOME="/opt/esp-open-sdk";
 export SMING_HOME="/opt/Sming/Sming"
 ```
 
-## Get Sming Core:
+## Get and Build Sming Core:
 ```shell
-cd /opt/
+cd ~
 git clone https://github.com/SmingHub/Sming.git
+cd Sming/Sming
+make
 ```
 
-## Get Sming Examples
+## Build spiffy (if required):
 ```shell
-mkdir -p ~/dev/
-cd ~/dev
-git clone https://github.com/SmingHub/Sming.git
+cd ~/Sming/Sming
+make spiffy
+```
 
 ## Build a 'Basic Blink' example:
+```shell
 cd Sming/Basic_Blink
 make
 ```
@@ -54,9 +51,3 @@ make
 ## Configuration
 You might want to configure your project before building.
 Edit **Makefile-user.mk**
-
-## Build Sming Library
-```shell
-cd $SMING_HOME
-make
-```
