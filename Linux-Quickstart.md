@@ -37,14 +37,14 @@ export SMING_HOME="/opt/Sming/Sming"
 ## Get Sming Core:
 ```shell
 cd /opt/
-git clone https://github.com/anakod/Sming.git
+git clone https://github.com/SmingHub/Sming.git
 ```
 
 ## Get Sming Examples
 ```shell
 mkdir -p ~/dev/
 cd ~/dev
-git clone https://github.com/anakod/Sming.git
+git clone https://github.com/SmingHub/Sming.git
 
 ## Build a 'Basic Blink' example:
 cd Sming/Basic_Blink
