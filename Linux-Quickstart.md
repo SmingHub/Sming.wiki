@@ -44,7 +44,7 @@ make spiffy
 
 ## Build a 'Basic Blink' example:
 ```shell
-cd Sming/Basic_Blink
+cd ~/Sming/Basic_Blink
 make
 ```
 
