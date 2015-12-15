@@ -41,6 +41,17 @@ SETX ESP_HOME c:\Espressif
 ```
 ### _Please make sure there are no trailing slashes at the end of both paths!_
 
+## 4. Make sure to have esptool2 in path environment variables (fot rBoot to work)
+```
+git clone https://github.com/raburton/esp8266
+### Download libwinpthread-1.dll from internet and copy to esptool2 directory and $(SMING_HOME)/spiffy directory
+cd esptool2
+make
+cd $(SMING_HOME)/spiffy
+make
+```
+Also make sure, mingw64/bin is path before cygwin bin in %PATH% environmental variable in windows. 
+
 ## Eclipse IDE variables
 You can manually add variables into Eclipse IDE: Window > Preferences -> C/C++ > Build > Environment
 
