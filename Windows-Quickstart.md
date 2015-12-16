@@ -39,6 +39,13 @@ choco install sming.examples -y -source 'https://www.myget.org/F/kireevco-chocol
 ### Configuration
 You might want to configure your project before building. Edit Makefile-user.mk  to the proper values
 
+### Confirm Environment
+_Make sure the MinGW make.exe is the only one in the path._
+```powershell
+# should only show one make
+where make.exe
+C:\Tools\mingw64\msys\1.0\bin\make.exe
+```
 ## Build Sming Library 
 1. Open Eclipse 
 2. Find *SmingFramework* project
