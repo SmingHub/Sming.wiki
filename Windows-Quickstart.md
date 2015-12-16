@@ -40,12 +40,21 @@ choco install sming.examples -y -source 'https://www.myget.org/F/kireevco-chocol
 You might want to configure your project before building. Edit Makefile-user.mk  to the proper values
 
 ### Confirm Environment
-_Make sure the MinGW make.exe is the only one in the path._
+_Make sure the MinGW make.exe is the only one in the path. This will correct most "make: *** No rule to make target" problems._
 ```powershell
 # should only show one make
 where make.exe
 C:\Tools\mingw64\msys\1.0\bin\make.exe
 ```
+
+_Fix the SDK 1.50 Problems_
+
+**If you're seeing errors like "undefined reference to aes_wrap", here's the fix.**
+
+1. Open C:\Espressif
+2. Rename ESP8266_SDK to ESP8266_SDK_150
+3. Rename ESP8266_SDK_130 to ESP8266_SDK
+
 ## Build Sming Library 
 1. Open Eclipse 
 2. Find *SmingFramework* project
