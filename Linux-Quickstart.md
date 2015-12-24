@@ -42,6 +42,15 @@ cd ~/Sming/Sming
 make spiffy
 ```
 
+## Build esptool2
+```shell
+cd ~
+git clone https://github.com/raburton/esptool2.git
+cd esptool2
+make
+sudo cp esptool2 /usr/bin
+```
+
 ## Build a 'Basic Blink' example:
 ```shell
 cd ~/Sming/Basic_Blink
