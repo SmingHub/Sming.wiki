@@ -42,7 +42,7 @@ cd ~/Sming/Sming
 make spiffy
 ```
 
-## Build esptool2
+## Build esptool2:
 ```shell
 cd ~
 git clone https://github.com/raburton/esptool2.git
