@@ -1,6 +1,6 @@
 You will need Sming 1.1 or newer to support cross-platform tools.
 You might want to use [sming-bootstrap](#).
-There is [precompiled (64-bit) esp-open-sdk](https://bintray.com/artifact/download/kireevco/generic/esp-open-sdk-1.4.0-linux-x86_64.tar.gz) available.
+There is precompiled esp-open-sdk [(64-bit)](https://bintray.com/artifact/download/kireevco/generic/esp-open-sdk-1.4.0-linux-x86_64.tar.gz) or [(32-bit)](https://www.dropbox.com/s/gblv9t13d4ybt42/esp-open-sdk-1.4.0-linux-x86.tar.gz?dl=0) available.
 
 ## Install prerequisites
 ##### Ubuntu
@@ -15,7 +15,7 @@ cd /opt/
 ```
 
 ## Build esp-open-sdk
-(Or get [precompiled (64-bit) esp-open-sdk](https://bintray.com/artifact/download/kireevco/generic/esp-open-sdk-1.4.0-linux-x86_64.tar.gz))
+(Or get precompiled esp-open-sdk [(64-bit)](https://bintray.com/artifact/download/kireevco/generic/esp-open-sdk-1.4.0-linux-x86_64.tar.gz) or [(32-bit)](https://www.dropbox.com/s/gblv9t13d4ybt42/esp-open-sdk-1.4.0-linux-x86.tar.gz?dl=0))
 ```
 git clone https://github.com/pfalcon/esp-open-sdk.git
 cd esp-open-sdk
