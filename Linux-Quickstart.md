@@ -53,7 +53,7 @@ sudo cp esptool2 /usr/bin
 
 ## Build a 'Basic Blink' example:
 ```shell
-cd ~/Sming/Basic_Blink
+cd ~/Sming/samples/Basic_Blink
 make
 ```
 
