@@ -10,6 +10,7 @@
 * [Examples](Examples)
 * [Library](Library)
 * [rBoot and OTA updates](rBoot-and-OTA-updating)
+* [Using with CLion](Using-with-CLion)
 
 ## Troubleshooting
 * [Windows](Troubleshooting-Windows)
