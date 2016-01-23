@@ -42,13 +42,19 @@ cd ~/Sming/Sming
 make spiffy
 ```
 
-## Build esptool2:
+## Build spiffy (if required):
 ```shell
-cd ~
-git clone https://github.com/raburton/esptool2.git
-cd esptool2
-make
-sudo cp esptool2 /usr/bin
+cd ~/Sming/Sming
+make spiffy
+```
+
+## Install esptool.py:
+```shell
+sudo apt-get install python-serial unzip
+wget https://github.com/themadinventor/esptool/archive/master.zip
+unzip master.zip
+mv esptool-master /opt/esp-open-sdk/esptool
+rm master.zip
 ```
 
 ## Build a 'Basic Blink' example:
