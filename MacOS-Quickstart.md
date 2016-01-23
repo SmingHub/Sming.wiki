@@ -26,8 +26,8 @@ https://github.com/SmingHub/Sming.wiki.git
 ## Install prebuilt ESP Alt SDK
 ```
 cd ~/
-curl -L -O https://bintray.com/artifact/download/kireevco/generic/esp-alt-sdk-v1.5.0.258-linux-x86_64.tar.gz
-sudo tar -zxf esp-alt-sdk-v1.5.0.258-linux-x86_64.tar.gz -C /opt/esp-open-sdk
+curl -L -O https://bintray.com/artifact/download/kireevco/generic/esp-alt-sdk-v1.5.0.258-macos-x86_64.zip
+sudo tar -zxf esp-alt-sdk-v1.5.0.258-macos-x86_64.tar.gz -C /opt/esp-open-sdk
 sudo chmod -R 775 /opt/esp-open-sdk
 ```
 You can also build it yourself [with Homebrew](https://github.com/pfalcon/esp-open-sdk#macos) or [with MacPorts](http://www.esp8266.com/wiki/doku.php?id=setup-osx-compiler-esp8266).
