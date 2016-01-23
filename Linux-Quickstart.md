@@ -63,6 +63,12 @@ cd ~/Sming/samples/Basic_Blink
 make
 ```
 
+## Build and flash a 'Basic Blink' example (using ttyUSB0):
+```shell
+cd ~/Sming/samples/Basic_Blink
+make flash
+```
+
 ## Configuration
 You might want to configure your project before building.
 Edit **Makefile-user.mk**
