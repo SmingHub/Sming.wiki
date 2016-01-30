@@ -42,12 +42,6 @@ cd ~/Sming/Sming
 make spiffy
 ```
 
-## Build spiffy (if required):
-```shell
-cd ~/Sming/Sming
-make spiffy
-```
-
 ## Install esptool.py:
 ```shell
 sudo apt-get install python-serial unzip
