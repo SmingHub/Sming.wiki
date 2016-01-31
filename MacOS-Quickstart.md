@@ -41,7 +41,10 @@ cd Sming/Sming
 sudo make
 sudo make spiffy
 ```
-
+_(Optional)_
+```
+sudo make spiffy
+```
 ## Configure Environment Variables
 _(used by Make and Eclipse - make sure to quit Eclipse first)_
 
