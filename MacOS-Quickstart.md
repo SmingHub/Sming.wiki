@@ -27,6 +27,7 @@ https://github.com/SmingHub/Sming.wiki.git
 ```
 cd ~/
 curl -L -O https://bintray.com/artifact/download/kireevco/generic/esp-alt-sdk-v1.5.0.258-macos-x86_64.zip
+sudo mkdir /opt/esp-open-sdk
 sudo tar -zxf esp-alt-sdk-v1.5.0.258-macos-x86_64.zip -C /opt/esp-open-sdk
 sudo chmod -R 775 /opt/esp-open-sdk
 ```
