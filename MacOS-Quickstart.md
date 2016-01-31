@@ -39,6 +39,7 @@ cd /opt/
 sudo git clone https://github.com/SmingHub/Sming.git
 cd Sming/Sming
 sudo make
+sudo make spiffy
 ```
 
 ## Configure Environment Variables
