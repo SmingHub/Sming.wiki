@@ -38,7 +38,7 @@ You can also build it yourself [with Homebrew](https://github.com/pfalcon/esp-op
 cd /opt/
 sudo git clone https://github.com/SmingHub/Sming.git
 cd Sming/Sming
-make
+sudo make
 ```
 
 ## Configure Environment Variables
