@@ -11,6 +11,7 @@
 * [Library](Library)
 * [rBoot and OTA updates](rBoot-and-OTA-updating)
 * [Using with CLion](Using-with-CLion)
+* [API Documentation](http://sminghub.github.io/)
 
 ## Troubleshooting
 * [Windows](Troubleshooting-Windows)
