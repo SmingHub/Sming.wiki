@@ -30,7 +30,7 @@ export SMING_HOME=~/Sming/Sming
 
 ## Get and Build Sming Core:
 ```shell
-cd ~
+cd $SMING_HOME/../..
 git clone https://github.com/SmingHub/Sming.git
 cd Sming/Sming
 make
@@ -38,7 +38,7 @@ make
 
 ## Build spiffy (if required):
 ```shell
-cd ~/Sming/Sming
+cd $SMING_HOME
 make spiffy
 ```
 
@@ -47,19 +47,20 @@ make spiffy
 sudo apt-get install python-serial unzip
 wget https://github.com/themadinventor/esptool/archive/master.zip
 unzip master.zip
-mv esptool-master /opt/esp-open-sdk/esptool
+mv esptool-master $ESP_HOME/esptool
 rm master.zip
 ```
+export PATH=$PATH:$ESP_HOME/esptool
 
 ## Build a 'Basic Blink' example:
 ```shell
-cd ~/Sming/samples/Basic_Blink
+cd $SMING_HOME/../samples/Basic_Blink
 make
 ```
 
 ## Build and flash a 'Basic Blink' example (using ttyUSB0):
 ```shell
-cd ~/Sming/samples/Basic_Blink
+cd $SMING_HOME/../samples/Basic_Blink
 make flash
 ```
 
