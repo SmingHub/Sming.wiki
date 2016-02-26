@@ -50,7 +50,11 @@ unzip master.zip
 mv esptool-master $ESP_HOME/esptool
 rm master.zip
 ```
-export PATH=$PATH:$ESP_HOME/esptool
+cd  $ESP_HOME
+git clone https://github.com/raburton/esptool2
+cd esptool2
+make
+export PATH=$PATH:$ESP_HOME/esptool2
 
 ## Build a 'Basic Blink' example:
 ```shell
