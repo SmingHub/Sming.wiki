@@ -36,9 +36,9 @@ export SMING_HOME=~/Sming/Sming
 ```shell
 cd $SMING_HOME/../..
 git clone https://github.com/SmingHub/Sming.git
-```
-If you don't want to use develop branch:
-```git checkout origin/master
+
+# If you don't want to use develop branch:
+git checkout origin/master
 
 cd Sming/Sming
 make
