@@ -25,7 +25,7 @@ Javadoc comments use the following style:
 
 * Start with /**
 * End with */
-* Each line (between start and end) starts with *
+* Each line (between start and end) starts with a space and a *
 * Doxygen commands are prefixed with @
 * Constants documentation use the command ///<
 
@@ -39,13 +39,13 @@ To configure a group to span code, use the @{ and @} commands. When appended to 
 
 ```
 /** @defgroup DateTime Date and time functions
-* @{
-*/
+ * @{
+ */
 ...
 /** @brief  Date and time class
 ...
-* @}
-*/
+ * @}
+ */
 ```
 
 To add some documentation comment to a group, use the @ingroup command. This may be performed several times within the Sming framework source code. The format is:
@@ -69,27 +69,27 @@ Constant values should be included in the _constants_ group, for example:
  To document a function, use the following comment style:
  
 ```
-	/** @brief  Brief description of function
-     *  @param  "Parameter name" Description of parameter (Default: value if defined)
-	 *	@param	... rest of parameters
-     *  @retval DataType Description of return value
-     *  @note   Any extra notes that may assist application developer
-     */
+/** @brief  Brief description of function
+ *  @param  "Parameter name" Description of parameter (Default: value if defined)
+ *	@param	... rest of parameters
+ *  @retval DataType Description of return value
+ *  @note   Any extra notes that may assist application developer
+ */
 ```
 
 For example:
 
 ```
-    /** @brief  Get human readable date and time
-     *  @param  format Select the date format, e.g. dtDateUS for mm.dd.yyyy (Default: dd.mm.yyyy)
-     *  @retval String Date and time in format dd.mm.yyyy hh:mm:ss
-     *  @note   Date separator may be changed by adding #define DT_DATE_SEPARATOR "/" to source code
-     */
+/** @brief  Get human readable date and time
+ *  @param  format Select the date format, e.g. dtDateUS for mm.dd.yyyy (Default: dd.mm.yyyy)
+ *  @retval String Date and time in format dd.mm.yyyy hh:mm:ss
+ *  @note   Date separator may be changed by adding #define DT_DATE_SEPARATOR "/" to source code
+ */
 	String toFullDateTimeString(dtDateFormat_t format = dtDateFormatEU);
 ```
 
 To document a Sming framework constant, use command ///<, for example:
 
 `
-	int8_t DayofWeek; ///< Day of week (0-6 Sunday is day 0)
+int8_t DayofWeek; ///< Day of week (0-6 Sunday is day 0)
 `
