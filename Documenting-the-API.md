@@ -31,11 +31,13 @@ Javadoc comments use the following style:
 
 Each API documentation comment should be part of a module. To define a module, use the @defgroup command. This should be performed only once within the Sming framework source code. The format is:
 
-`@defgroup groupname Brief description of the group`
+`
+@defgroup groupname Brief description of the group
+`
 
 To configure a group to span code, use the @{ and @} commands. When appended to a comment block, @{ will include all subsequent javadoc comments until the next @} command. For example:
 
-`
+```
 /** @defgroup DateTime Date and time functions
 * @{
 */
@@ -44,7 +46,7 @@ To configure a group to span code, use the @{ and @} commands. When appended to 
 ...
 * @}
 */
-`
+```
 
 To add some documentation comment to a group, use the @ingroup command. This may be performed several times within the Sming framework source code. The format is:
 
@@ -58,33 +60,33 @@ It is common to be able to define a group and span a whole file using @defgroup 
 
 Constant values should be included in the _constants_ group, for example:
 
-`
+```
 /** @brief  ESP GPIO pin configuration
  *  @ingroup constants
  */
-`
+```
  
  To document a function, use the following comment style:
  
-`
+```
 	/** @brief  Brief description of function
      *  @param  "Parameter name" Description of parameter (Default: value if defined)
 	 *	@param	... rest of parameters
      *  @retval DataType Description of return value
      *  @note   Any extra notes that may assist application developer
      */
-`
+```
 
 For example:
 
-`
+```
     /** @brief  Get human readable date and time
      *  @param  format Select the date format, e.g. dtDateUS for mm.dd.yyyy (Default: dd.mm.yyyy)
      *  @retval String Date and time in format dd.mm.yyyy hh:mm:ss
      *  @note   Date separator may be changed by adding #define DT_DATE_SEPARATOR "/" to source code
      */
 	String toFullDateTimeString(dtDateFormat_t format = dtDateFormatEU);
-`
+```
 
 To document a Sming framework constant, use command ///<, for example:
 
