@@ -1,7 +1,7 @@
 Sming - Documenting the API
 ===========================
 
-This guide describes how to document the Sming API.
+This guide describes how to document the Sming API. It is aimed at developers of the framework, not users of the framework.
 
 Sming API documentation is created using javadoc style comments within the source code. Comments are added to header files and doxygen is used to create HTML documentation. API documentation is organised as a set of _modules_, each of which represents a logical topic, e.g. Date and Time.
 
