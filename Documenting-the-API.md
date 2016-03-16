@@ -48,13 +48,21 @@ To configure a group to span code, use the @{ and @} commands. When appended to 
  */
 ```
 
-To add some documentation comment to a group, use the @ingroup command. This may be performed several times within the Sming framework source code. The format is:
+To add some documentation comment to a group, use the @addtogroup command. This may be performed several times within the Sming framework source code. The format is:
 
 `
-@ingroup groupname
+@addtogroup groupname
 `
 
-Use the @{ @} commands to span comments. This avoids the need to add @ingroup commands to each comment.
+Use the @{ @} commands to span comments. This avoids the need to add @addtogroup commands to each comment.
+
+To create a hierarchy of groups, use the @ingroup command for child groups, for example:
+
+```
+/** @defgroup SystemTime System time functions
+ *  @ingroup DataTime
+ ...
+```
 
 It is common to be able to define a group and span a whole file using @defgroup and @{ @} commands. This is often possible when all content of a header file relates to a common topic.
 
