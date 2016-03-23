@@ -9,12 +9,12 @@ Open an *administrative* **cmd.exe** command prompt and paste the text from the 
  
 ## Add package repository
 ```
-choco sources add -name kireevco -source 'https://www.myget.org/F/kireevco-chocolatey/'
+choco sources add -name kireevco -source 'https://www.myget.org/f/kireevco-chocolatey/'
 ```
 ## Install Sming
 ```powershell
 # Powershell - run as Administrator
-choco install sming -y -source 'https://www.myget.org/F/kireevco-chocolatey/'
+choco install sming -y -source 'https://www.myget.org/f/kireevco-chocolatey/'
 ```
 
 _It will install automatically_
@@ -27,14 +27,14 @@ _It will install automatically_
  
 If for some reason you don't want Eclipse, UDK, mingw and Environment configured just run:
 ```powershell
-choco install sming.core -y -source 'https://www.myget.org/F/kireevco-chocolatey/'
+choco install sming.core -y -source 'https://www.myget.org/f/kireevco-chocolatey/'
 ```
 
 ## Install Sming Examples (optional)
 _This will download latest examples and create desktop shortcut *Sming Examples*._
 ```powershell
 # Run as Administrator
-choco install sming.examples -y -source 'https://www.myget.org/F/kireevco-chocolatey/'
+choco install sming.examples -y -source 'https://www.myget.org/f/kireevco-chocolatey/'
 ```
 ### Configuration
 You might want to configure your project before building. Edit Makefile-user.mk  to the proper values
@@ -64,7 +64,7 @@ or
 
 ```
 cd c:\tools\sming.core\Sming
-make
+make all
 ```
 
 ## Build Basic_Blink
