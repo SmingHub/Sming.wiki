@@ -9,7 +9,7 @@ sudo apt-get install make unrar autoconf automake libtool libtool-bin gcc g++ gp
 ```
 ##### Fedora
 ```shell
-sudo dnf install make unrar autoconf automake libtool gcc gcc-c++ gperf flex bison texinfo gawk ncurses-devel libexpat-dev python sed python-serial srecord bc git
+sudo dnf install make unrar autoconf automake libtool gcc gcc-c++ gperf flex bison texinfo gawk ncurses-devel expat-devel python sed pyserial srecord bc git
 ```
 ## Prepare directory
 _We recommend /opt/ but you can use anything you want_
