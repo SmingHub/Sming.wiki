@@ -27,12 +27,18 @@ cd esp-open-sdk
 make STANDALONE=y # It will take a while...
 ```
 
+
 ## Set ENV Variables
 ```shell
 export ESP_HOME=/opt/esp-open-sdk
 export SMING_HOME=~/Sming/Sming
 ```
+To Sming environment paths permanently:
+Just go to the Sming home directory /opt/Sming/Sming and edit the file Makefile:
+because this library has defaults for a nutter and programmers (like myself add config options and never document them)  
 
+[more information here](https://primalcortex.wordpress.com/2015/10/08/esp8266-setting-up-sming-and-netbeans/)
+ 
 ## Get and Build Sming Core:
 ```shell
 cd $SMING_HOME/../..
