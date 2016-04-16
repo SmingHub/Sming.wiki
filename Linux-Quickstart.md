@@ -24,6 +24,8 @@ cd /opt/
 ```
 git clone https://github.com/pfalcon/esp-open-sdk.git
 cd esp-open-sdk
+
+sudo chown -R [username] ./ # be careful this command and do damage if used in the wrong directory, try with out sudo first!
 make STANDALONE=y # It will take a while...
 ```
 
