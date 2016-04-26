@@ -22,7 +22,7 @@ cd /opt/
 ## Build esp-open-sdk
 (Or get precompiled esp-open-sdk [(64-bit)](https://bintray.com/artifact/download/kireevco/generic/esp-open-sdk-1.4.0-linux-x86_64.tar.gz) or [(32-bit)](https://bintray.com/artifact/download/riban/generic/esp-open-sdk-1.4.0-linux-x86.tar.gz))
 ```
-git clone https://github.com/pfalcon/esp-open-sdk.git
+git clone --recursive https://github.com/pfalcon/esp-open-sdk.git
 cd esp-open-sdk
 
 sudo chown -R [username] ./ # be careful this command and do damage if used in the wrong directory, try with out sudo first!
