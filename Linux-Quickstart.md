@@ -33,7 +33,7 @@ make STANDALONE=y # It will take a while...
 ## Set ENV Variables
 ```shell
 export ESP_HOME=/opt/esp-open-sdk
-export SMING_HOME=~/Sming/Sming
+export SMING_HOME=/opt/Sming/Sming
 ```
 To Sming environment paths permanently:
 Just go to the Sming home directory /opt/Sming/Sming and edit the file Makefile:
