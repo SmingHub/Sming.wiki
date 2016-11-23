@@ -5,12 +5,12 @@ There is precompiled esp-open-sdk [(64-bit)](https://bintray.com/artifact/downlo
 ## Install prerequisites
 ##### Ubuntu
 ```shell
-sudo apt-get install make unrar autoconf automake libtool libtool-bin gcc g++ gperf flex bison texinfo gawk ncurses-dev libexpat1-dev python sed python-serial python-dev srecord bc git help2man
+sudo apt-get install make unrar autoconf automake libtool libtool-bin gcc g++ gperf flex bison texinfo gawk ncurses-dev libexpat1-dev python sed python-serial python-dev srecord bc git help2man unzip
 
 ```
 ##### Fedora
 ```shell
-sudo dnf install make unrar autoconf automake libtool gcc gcc-c++ gperf flex bison texinfo gawk ncurses-devel expat-devel python sed pyserial srecord bc git patch
+sudo dnf install make unrar autoconf automake libtool gcc gcc-c++ gperf flex bison texinfo gawk ncurses-devel expat-devel python sed pyserial srecord bc git patch unzip
 ```
 ## Prepare directory
 _We recommend /opt/ but you can use anything you want_
