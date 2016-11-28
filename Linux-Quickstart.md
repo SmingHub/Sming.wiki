@@ -10,7 +10,7 @@ sudo apt-get install make unrar autoconf automake libtool libtool-bin gcc g++ gp
 ```
 ##### Fedora
 ```shell
-sudo dnf install make unrar autoconf automake libtool gcc gcc-c++ gperf flex bison texinfo gawk ncurses-devel expat-devel python sed pyserial srecord bc git patch unzip
+sudo dnf install make autoconf automake libtool gcc gcc-c++ gperf flex bison texinfo gawk ncurses-devel expat-devel python sed pyserial srecord bc git patch unzip
 ```
 ## Prepare directory
 _We recommend /opt/ but you can use anything you want_
@@ -26,7 +26,7 @@ git clone --recursive https://github.com/pfalcon/esp-open-sdk.git
 cd esp-open-sdk
 
 sudo chown -R [username] ./ # be careful this command and do damage if used in the wrong directory, try with out sudo first!
-make STANDALONE=y # It will take a while...
+make VENDOR_SDK=1.5.4 STANDALONE=y # It will take a while...
 ```
 
 
