@@ -29,6 +29,11 @@ If for some reason you don't want Eclipse, UDK, mingw and Environment configured
 ```powershell
 choco install sming.core -y -source 'https://www.myget.org/f/kireevco-chocolatey/'
 ```
+## Configure git for Windows environment
+_Configure your git client to leave line-endings intact or else patching will fail:_
+```
+git config --global core.autocrlf input
+```
 
 ## Install Sming Examples (optional)
 _This will download latest examples and create desktop shortcut *Sming Examples*._
