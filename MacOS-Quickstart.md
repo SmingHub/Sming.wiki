@@ -37,13 +37,18 @@ You can also build it yourself [with Homebrew](https://github.com/pfalcon/esp-op
 ```shell
 cd /opt/
 sudo git clone https://github.com/SmingHub/Sming.git
+
 cd Sming/Sming
+
+# You will get a copy of our `develop` branch which intended for developers 
+# and it is the one where all new cool (unstable) features are landing. 
+
+# If you want to use our stable branch type the command below
+git checkout origin/master
+
 sudo make
 ```
-_(Optional)_
-```
-sudo make spiffy
-```
+
 ## Configure Environment Variables
 _(used by Make and Eclipse - make sure to quit Eclipse first)_
 
