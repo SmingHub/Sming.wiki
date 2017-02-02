@@ -55,17 +55,14 @@ because this library has defaults for a nutter and programmers (like myself add 
 cd $SMING_HOME/../..
 git clone https://github.com/SmingHub/Sming.git
 
-# If you don't want to use develop branch:
+# You will get a copy of our `develop` branch which intended for developers 
+# and it is the one where all new cool (unstable) features are landing. 
+
+# If you want to use our stable branch type the command below
 git checkout origin/master
 
 cd Sming/Sming
 make
-```
-
-## Build spiffy (if required):
-```shell
-cd $SMING_HOME
-make spiffy
 ```
 
 ## Install esptool.py:
@@ -81,6 +78,7 @@ rm master.zip
 ```shell
 cd  $ESP_HOME
 git clone https://github.com/raburton/esptool2
+# For the command above: do NOT use the --recursive option as it will break the patching of the third-party libraries.
 cd esptool2
 make
 export PATH=$PATH:$ESP_HOME/esptool2
