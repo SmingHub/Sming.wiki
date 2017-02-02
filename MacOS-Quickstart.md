@@ -37,6 +37,8 @@ You can also build it yourself [with Homebrew](https://github.com/pfalcon/esp-op
 ```shell
 cd /opt/
 sudo git clone https://github.com/SmingHub/Sming.git
+# Warning: Do NOT use the --recursive option for the command above. 
+#          Our build mechanism will take care to get the third-party sources and patch them, if needed.
 
 cd Sming/Sming
 
