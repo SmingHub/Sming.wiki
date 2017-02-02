@@ -54,6 +54,8 @@ because this library has defaults for a nutter and programmers (like myself add 
 ```shell
 cd $SMING_HOME/../..
 git clone https://github.com/SmingHub/Sming.git
+# Warning: Do NOT use the --recursive option for the command above. 
+#          Our build mechanism will take care to get the third-party sources and patch them, if needed.
 
 # You will get a copy of our `develop` branch which intended for developers 
 # and it is the one where all new cool (unstable) features are landing. 
