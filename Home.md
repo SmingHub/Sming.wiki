@@ -13,6 +13,7 @@
 * [rBoot and OTA updates](rBoot-and-OTA-updating)
 * [Using with CLion](Using-with-CLion)
 * [API Documentation](http://sminghub.github.io/)
+* [Contributing](https://github.com/SmingHub/Sming/blob/develop/CONTRIBUTING.md)
 
 ## Troubleshooting
 * [Windows](Troubleshooting-Windows)
