@@ -21,13 +21,13 @@ cd /opt/
 ## Build esp-open-sdk
 (Or get precompiled esp-open-sdk 
 1.5.4 
-[(x86_64-bit)](https://dl.dropboxusercontent.com/u/9884508/esp-open-sdk-1.5.4-linux-x86_64.tar.gz) 
-[(x86_32-bit)](https://dl.dropboxusercontent.com/u/9884508/esp-open-sdk-1.5.4-linux-x86.tar.gz) 
-[(Raspbian)](https://dl.dropboxusercontent.com/u/9884508/esp-open-sdk-1.5.4-linux-rpi.tar.gz) 
+[(x86_64-bit)](https://www.dropbox.com/s/dx9tcqnx0yj61i3/esp-open-sdk-1.5.4-linux-x86_64.tar.gz?dl=1) 
+[(x86_32-bit)](https://www.dropbox.com/s/mzo7kp8nsnsfzc2/esp-open-sdk-1.5.4-linux-x86.tar.gz?dl=1) 
+[(Raspbian)](https://www.dropbox.com/s/b8omfjk9bzeo3dc/esp-open-sdk-1.5.4-linux-rpi.tar.gz?dl=1) 
 or 1.4.0 
-[(x86_64-bit)](https://bintray.com/artifact/download/kireevco/generic/esp-open-sdk-1.4.0-linux-x86_64.tar.gz) 
-[(x86_32-bit)](https://dl.dropboxusercontent.com/u/9884508/esp-open-sdk-1.4.0-linux-x86.tar.gz) 
-[(Raspbian)](https://dl.dropboxusercontent.com/u/9884508/esp-open-sdk-1.4.0-linux-rpi.tar.gz) )
+[(x86_64-bit)](https://www.dropbox.com/s/ge2km06rre1n6e0/esp-open-sdk-1.4.0-linux-x86_64.tar.gz?dl=1) 
+[(x86_32-bit)](https://www.dropbox.com/s/gblv9t13d4ybt42/esp-open-sdk-1.4.0-linux-x86.tar.gz?dl=1) 
+[(Raspbian)](https://www.dropbox.com/s/5yzdxa7hxzu41qz/esp-open-sdk-1.4.0-linux-rpi.tar.gz?dl=1) )
 
 
 ```
