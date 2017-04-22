@@ -10,6 +10,7 @@
 ## Information
 * [Examples](Examples)
 * [Library](Library)
+* [Arduino libraries](Arduino-libs)
 * [rBoot and OTA updates](rBoot-and-OTA-updating)
 * [Using with CLion](Using-with-CLion)
 * [API Documentation](http://sminghub.github.io/)
