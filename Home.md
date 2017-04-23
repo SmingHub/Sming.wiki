@@ -12,9 +12,12 @@
 * [Library](Library)
 * [Arduino libraries](Arduino-libs)
 * [rBoot and OTA updates](rBoot-and-OTA-updating)
-* [Using with CLion](Using-with-CLion)
 * [API Documentation](http://sminghub.github.io/)
 * [Contributing](https://github.com/SmingHub/Sming/blob/develop/CONTRIBUTING.md)
+
+## Tools integration
+* [Using with CLion](Using-with-CLion)
+* [Using with MS Visual Studio Code](Using-with-VSCode)
 
 ## Troubleshooting
 * [Windows](Troubleshooting-Windows)
