@@ -22,7 +22,7 @@
   "emeraldwalk.runonsave": {
     "commands": [
       {
-        "match": "\\.(cpp|h)$",
+        "match": "\\.(c|cpp|h|hpp)$",
         "isAsync": true,
         "cmd": "gtags ${workspaceRoot}"
       }
