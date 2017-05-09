@@ -9,5 +9,7 @@ Both polling and interrupt based interfaces work without modifications. Once per
 ## Libraries that are known to not work
 
 ## Adapted Arduino libraries
+Some libraries require adaptation for use with Sming, or at least benefit from couple of small changes. The interface is identical to original lib or changes are so small that the client code can be reused on Arduino platform.
+
 ### [PCF857x](https://github.com/zgoda/Sming_PCF857x)
 More features than `I2CIO.h` and support for 16-pin PCF8575. Stripped of unnecessary items, fits only Sming (not interchangeable with original Arduino code). Library interface not changed so the code is completely portable.
