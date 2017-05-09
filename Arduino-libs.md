@@ -7,3 +7,7 @@ Rotary encoder support. This library is loop-based - requires periodic call to e
 Both polling and interrupt based interfaces work without modifications. Once per 400 ms polling seems enough and can be resolved with Timer. There is [I2C version](https://github.com/joeyoung/arduino_keypads) too but it requires Sming >= 3.2 with I2C subsystem ported from Arduino.
 
 ## Libraries that are known to not work
+
+## Adapted Arduino libraries
+### [PCF857x](https://github.com/zgoda/Sming_PCF857x)
+More features than `I2CIO.h` and support for 16-pin PCF8575. Stripped of unnecessary items, fits only Sming (not interchangeable with original Arduino code). Library interface not changed so the code is completely portable.
