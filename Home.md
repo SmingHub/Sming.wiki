@@ -21,7 +21,7 @@
 
 ## Troubleshooting
 * [Windows](Troubleshooting-Windows)
-* [Application prints random symbols and restarts](Application prints random symbols and restarts)
+* [Application prints random symbols and restarts](Application-prints-random-symbols-and-restarts)
 * [Sample X does not compile! What shall I do?](Sample-Compilation-Issues)
 
 Check _[User questions](https://github.com/SmingHub/Sming/issues?q=label%3Aquestion+is%3Aall)_ before posting a github issues. Maybe someone else had a similar issue!
