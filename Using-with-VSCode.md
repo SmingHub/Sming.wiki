@@ -16,7 +16,7 @@
 ## Step by step
 * install VS Code, extensions and tools
 * update paths configuration in `${workspaceRoot}/.vscode/c_cpp_properties.json` so the list includes toolchain include path (`${ESP_HOME}/xtensa-lx106-elf/xtensa-lx106-elf/include`), Sming framework include paths (`${SMING_HOME}` and `${SMING_HOME}/system/include`) and possibly your project additional paths (eg. `${workspaceRoot}/lib`)
-* define RunOnSave task to regenerate GNU Global files on every save, eg:
+* define RunOnSave task in your `${workspaceRoot}/.vscode/settings.json` (create file if does not exist) to regenerate GNU Global database on every save, eg:
 ```json
 {
   "emeraldwalk.runonsave": {
@@ -30,7 +30,7 @@
   }
 }
 ```
-* create file `${workspaceRoot}/.vscode/tasks.json` and define tasks you want to run from command palette, eg:
+* create file `${workspaceRoot}/.vscode/tasks.json` and define tasks you want to run from command palette, eg minimal set:
 ```json
 {
   "version": "0.1.0",
