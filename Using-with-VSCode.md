@@ -9,6 +9,11 @@ For easier integration make sure you have both `ESP_HOME` and `SMING_HOME` expor
 * [C++ Intellisense extension](https://marketplace.visualstudio.com/items?itemName=austin.code-gnu-global)
 * [GNU Global](https://www.gnu.org/software/global/)
 
+## Fire and forget way
+* install VS Code, extensions and tools
+* download sming-qstart.py from https://github.com/zgoda/sming-qstart/blob/master/sming-qstart.py
+* run it from terminal, eg. `python sming-qstart.py myproject`, see the [program documentation](https://github.com/zgoda/sming-qstart/blob/master/README.md) for detailed invocation options
+
 ## Easy way
 * install VS Code, extensions and tools
 * clone project skeleton using https://github.com/zgoda/sming-skel.git as source
