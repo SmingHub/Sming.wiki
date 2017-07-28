@@ -1,5 +1,5 @@
 ## Install Chocolatey
-This is a package manger, like apt-get but for Windows. Offical website: https://chocolatey.org
+This is a package manager, like apt-get but for Windows. Official website: https://chocolatey.org
  
 Open an *administrative* **cmd.exe** command prompt and paste the text from the box below and press enter:
 ```powershell
@@ -9,12 +9,12 @@ Open an *administrative* **cmd.exe** command prompt and paste the text from the 
  
 ## Add package repository
 ```
-choco sources add -name kireevco -source 'https://www.myget.org/f/kireevco-chocolatey/'
+choco sources add -name sming -source 'https://www.myget.org/F/sming/''
 ```
 ## Install Sming
 ```powershell
 # Powershell - run as Administrator
-choco install sming -y -source 'https://www.myget.org/f/kireevco-chocolatey/'
+choco install sming -y -source 'https://www.myget.org/f/sming/'
 ```
 
 _It will install automatically_
@@ -27,7 +27,7 @@ _It will install automatically_
  
 If for some reason you don't want Eclipse, UDK, mingw and Environment configured just run:
 ```powershell
-choco install sming.core -y -source 'https://www.myget.org/f/kireevco-chocolatey/'
+choco install sming.core -y -source 'https://www.myget.org/f/sming/'
 ```
 ## Configure git for Windows environment
 _Configure your git client to leave line-endings intact or else patching will fail:_
@@ -39,7 +39,7 @@ git config --global core.autocrlf input
 _This will download latest examples and create desktop shortcut *Sming Examples*._
 ```powershell
 # Run as Administrator
-choco install sming.examples -y -source 'https://www.myget.org/f/kireevco-chocolatey/'
+choco install sming.examples -y -source 'https://www.myget.org/f/sming/'
 ```
 ### Configuration
 You might want to configure your project before building. Edit Makefile-user.mk  to the proper values
@@ -79,15 +79,16 @@ make all
 
 ---
 ## Update Sming
-Sming is very dynamic and updates are usually announced in gitter.
+Sming is very dynamic and updates are usually announced in gitter. The command below will get for you the latest `stable` release. 
+
 ```powershell
-choco upgrade sming -y -source 'https://www.myget.org/F/kireevco-chocolatey/'
+choco upgrade sming -y -source 'https://www.myget.org/F/sming/'
 ```
 
 ## Force Reinstall Sming
 In case something is broken, this will overwrite current sming installation.
 ```powershell
-choco install sming -y -force -source 'https://www.myget.org/F/kireevco-chocolatey/'
+choco install sming -y -force -source 'https://www.myget.org/F/sming/'
 ```
 
 ## If you don't use Chocolatey
