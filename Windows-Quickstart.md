@@ -9,7 +9,7 @@ Open an *administrative* **cmd.exe** command prompt and paste the text from the 
  
 ## Add package repository
 ```
-choco sources add -name sming -source 'https://www.myget.org/F/sming/''
+choco sources add -name sming -source 'https://www.myget.org/F/sming/'
 ```
 ## Install Sming
 ```powershell
