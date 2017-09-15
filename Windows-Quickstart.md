@@ -14,7 +14,7 @@ choco sources add -name smingrepo -source 'https://www.myget.org/F/sming/'
 ## Install Sming
 ```powershell
 # Powershell - run as Administrator
-choco install sming
+choco install -y sming
 ```
 
 _It will install automatically_
