@@ -18,14 +18,12 @@ choco install -y sming
 ```
 
 _It will install automatically_
-- Java Runtime 8
-- Eclipse C/C++ ([source](https://github.com/kireevco/chocolatey-packages/blob/master/manual/eclipse-cpp/tools/chocolateyInstall.ps1))
 - Unofficial Espressif Development Kit for Windows ([source](https://github.com/kireevco/chocolatey-packages/blob/master/manual/esp8266-udk/tools/chocolateyInstall.ps1))
 - Mingw & required packages ([source](https://github.com/kireevco/chocolatey-packages/blob/master/manual/sming/tools/chocolateyInstall.ps1))
 - Latest stable version of Sming ([source](https://github.com/kireevco/chocolatey-packages/blob/master/manual/sming.core/tools/chocolateyInstall.ps1))
 - Spiffy ([source](https://github.com/kireevco/chocolatey-packages/blob/master/manual/spiffy/tools/chocolateyInstall.ps1))
  
-If for some reason you don't want Eclipse, UDK, mingw and Environment configured just run:
+If for some reason don't want UDK, mingw and Environment configured just run:
 ```powershell
 choco install sming.core -y -source 'https://www.myget.org/f/sming/'
 ```
@@ -36,7 +34,14 @@ git config --global core.autocrlf input
 ```
 
 ## Install Sming Examples (optional)
-_This will download latest examples and create desktop shortcut *Sming Examples*._
+_This will install 
+
+- Java Runtime 8
+- Eclipse C/C++ ([source](https://github.com/kireevco/chocolatey-packages/blob/master/manual/eclipse-cpp/tools/chocolateyInstall.ps1))
+- `sming` package 
+
+and will create desktop shortcut *Sming Examples*._
+
 ```powershell
 # Run as Administrator
 choco install sming.examples -y
