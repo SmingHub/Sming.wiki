@@ -39,7 +39,7 @@ git config --global core.autocrlf input
 _This will download latest examples and create desktop shortcut *Sming Examples*._
 ```powershell
 # Run as Administrator
-choco install sming.examples -y -source 'https://www.myget.org/f/sming/'
+choco install sming.examples -y
 ```
 ### Configuration
 You might want to configure your project before building. Edit Makefile-user.mk  to the proper values
@@ -82,7 +82,7 @@ make all
 Sming is very dynamic and updates are usually announced in gitter. The command below will get for you the latest `stable` release. 
 
 ```powershell
-choco upgrade sming -y -source 'https://www.myget.org/F/sming/'
+choco upgrade sming -y
 ```
 
 ## Force Reinstall Sming
