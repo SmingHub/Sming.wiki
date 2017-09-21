@@ -68,7 +68,7 @@ _Fix the SDK 1.50 Problems_
 or
 
 ```
-cd c:\tools\sming.core\Sming
+cd c:\tools\sming\Sming
 make all
 ```
 
