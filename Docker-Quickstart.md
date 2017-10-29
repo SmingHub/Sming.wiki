@@ -10,7 +10,7 @@ With docker compose we can define the entire multi-container application in sing
 
 Visit the official [Docker Compose Installation Page](https://docs.docker.com/compose/install/) and follow the instructions tailored for your operating system. 
 
-## Ajust your setting
+## Adjust your setting
 
 ```
 sming-ide:
