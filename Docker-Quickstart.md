@@ -10,7 +10,7 @@ With docker compose we can define the entire multi-container application in sing
 
 Visit the official [Docker Compose Installation Page](https://docs.docker.com/compose/install/) and follow the instructions tailored for your operating system. 
 
-## Adjust your setting
+## Adjust your settings
 
 ```
 sming-ide:
@@ -25,7 +25,7 @@ sming-ide:
  - "10080:80"
  
  devices:
-  # uncomment to map your serial USB adaptator 
+  # uncomment to map your serial USB adaptor 
   #- "/dev/ttyUSB0:/dev/ttyUSB0"
 
  
