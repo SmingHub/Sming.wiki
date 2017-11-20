@@ -34,7 +34,7 @@ or 1.4.0
 git clone --recursive https://github.com/pfalcon/esp-open-sdk.git
 cd esp-open-sdk
 
-sudo chown -R [username] ./ # be careful this command and do damage if used in the wrong directory, try with out sudo first!
+sudo chown -R [username] ./ # be careful this command and do damage if used in the wrong directory, try without sudo first!
 make VENDOR_SDK=1.5.4 STANDALONE=y # It will take a while...
 ```
 
