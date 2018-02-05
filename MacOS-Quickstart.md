@@ -41,9 +41,9 @@ brew install gnu-sed --with-default-names
 ## Install prebuilt ESP Alt SDK
 ```
 cd ~/
-curl -L -O https://bintray.com/artifact/download/kireevco/generic/esp-alt-sdk-v1.5.0.258-macos-x86_64.zip
-sudo mkdir /opt/esp-open-sdk
-sudo tar -zxf esp-alt-sdk-v1.5.0.258-macos-x86_64.zip -C /opt/esp-open-sdk
+curl -L -O  https://dl.bintray.com/sminghub/toolchain/esp-open-sdk-2.0-macosx.tgz
+sudo mkdir -p /opt/
+sudo tar -zxf esp-open-sdk-2.0-macosx.tgz -C /opt/
 sudo chmod -R 775 /opt/esp-open-sdk
 ```
 You can also build it yourself [with Homebrew](https://github.com/pfalcon/esp-open-sdk#macos) or [with MacPorts](http://www.esp8266.com/wiki/doku.php?id=setup-osx-compiler-esp8266).
