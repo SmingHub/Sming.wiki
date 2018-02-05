@@ -19,10 +19,25 @@ brew install Caskroom/cask/eclipse-cpp
 ## Install build toolchain
 ```shell 
 brew tap homebrew/dupes
-brew install binutils coreutils automake wget gawk libtool gettext gperf gnu-sed --with-default-names grep
+brew install binutils coreutils automake wget gawk libtool gettext gperf grep
 export PATH="/usr/local/opt/gnu-sed/libexec/gnubin:$PATH"
 ```
-https://github.com/SmingHub/Sming.wiki.git
+
+Install gnu-sed and make sure that it is the default `sed` command line application. 
+For the installation use the commands below:
+```shell
+brew tap homebrew/dupes
+brew install gnu-sed --with-default-names
+```
+
+If you have already installed `gnu-sed` but it is not the default one then make sure to uninstall it and install it again with the correct options. This can be done using the commands below:
+
+```shell
+brew uninstall gnu-sed
+brew install gnu-sed --with-default-names
+```
+
+
 ## Install prebuilt ESP Alt SDK
 ```
 cd ~/
@@ -35,8 +50,9 @@ You can also build it yourself [with Homebrew](https://github.com/pfalcon/esp-op
 
 ## Get And Build Sming Core:
 ```shell
-cd /opt/
-sudo git clone https://github.com/SmingHub/Sming.git
+cd <your-favourite-development-folder>/
+
+git clone https://github.com/SmingHub/Sming.git
 # Warning: Do NOT use the --recursive option for the command above. 
 #          Our build mechanism will take care to get the third-party sources and patch them, if needed.
 
@@ -48,7 +64,11 @@ cd Sming/Sming
 # If you want to use our stable branch type the command below
 git checkout origin/master
 
-sudo make
+# And finally set the SMING_HOME environment variable to point to <your-favourite-development-folder>/Sming/Sming
+
+export SMING_HOME=`pwd`
+
+make
 ```
 
 ## Configure Environment Variables
@@ -61,15 +81,17 @@ sudo /usr/libexec/PlistBuddy -c "Add :LSEnvironment:SMING_HOME string '/opt/smin
 sudo /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -v -f /opt/homebrew-cask/Caskroom/eclipse-cpp/4.5.1/Eclipse.app
 ```
 
-## Get Sming Examples
-(Currently nor required - it is a part of Core)
+## Compile Sming Examples
+You can find all examples coming with Sming under the `samples` folder. 
+
 ```shell
-mkdir -p ~/dev
-cd ~/dev
-git clone https://github.com/SmingHub/Sming.git
+cd $SMING_HOME/../samples/
 ```
 
-## Build Basic_Blink
-1. Open Eclipse
-2. Import Basic_Blink
-3. Build
+If you want to test some of the examples the following sequence of commands can help you:
+```
+cd $SMING_HOME/../samples/
+cd Basic_Blink
+make
+# The command below will upload the sample code to your ESP8266 device
+make flash  
