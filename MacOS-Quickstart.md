@@ -37,8 +37,7 @@ brew uninstall gnu-sed
 brew install gnu-sed --with-default-names
 ```
 
-
-## Install prebuilt ESP Alt SDK
+## Install prebuilt Open ESP SDK
 ```
 cd ~/
 curl -L -O  https://dl.bintray.com/sminghub/toolchain/esp-open-sdk-2.0-macosx.tgz
@@ -72,6 +71,16 @@ make
 ```
 
 ## Configure Environment Variables
+Open with a text editor the `.profile` file in your home directory. And add at the end the following lines:
+
+```shell
+export ESP_HOME=/opt/esp-open/sdk
+export SMING_HOME=<your-favourite-development-folder>/Sming/Sming
+```
+
+Make sure to replace <your-favourite-development-folder> in the command above with the actual directory on your local disk.
+
+### (Optional step) 
 _(used by Make and Eclipse - make sure to quit Eclipse first)_
 
 If you installed Eclipse manually, substitute `/opt/homebrew-cask/Caskroom/eclipse-cpp/4.5.1/Eclipse.app` to `/Applications/Eclipse/eclipse.app`
