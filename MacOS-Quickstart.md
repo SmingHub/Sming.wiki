@@ -76,7 +76,7 @@ export ESP_HOME=/opt/esp-open/sdk
 export SMING_HOME=<your-favourite-development-folder>/Sming/Sming
 ```
 
-Make sure to replace <your-favourite-development-folder> in the command above with the actual directory on your local disk.
+Make sure to replace `<your-favourite-development-folder>` in the command above with the actual directory on your local disk.
 
 ### (Optional step) 
 _(used by Make and Eclipse - make sure to quit Eclipse first)_
