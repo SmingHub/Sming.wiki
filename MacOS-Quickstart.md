@@ -58,8 +58,8 @@ cd Sming/Sming
 # You will get a copy of our `develop` branch which intended for developers 
 # and it is the one where all new cool (unstable) features are landing. 
 
-# If you want to use our stable branch type the command below
-git checkout origin/master
+# If you want to use our stable branch then uncomment the command below
+# git checkout origin/master
 
 # And finally set the SMING_HOME environment variable to point to <your-favourite-development-folder>/Sming/Sming
 
