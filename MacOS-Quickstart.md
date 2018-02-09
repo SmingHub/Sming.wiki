@@ -18,7 +18,6 @@ brew install Caskroom/cask/eclipse-cpp
 
 ## Install build toolchain
 ```shell 
-brew tap homebrew/dupes
 brew install binutils coreutils automake wget gawk libtool gettext gperf grep
 export PATH="/usr/local/opt/gnu-sed/libexec/gnubin:$PATH"
 ```
@@ -26,7 +25,6 @@ export PATH="/usr/local/opt/gnu-sed/libexec/gnubin:$PATH"
 Install gnu-sed and make sure that it is the default `sed` command line application. 
 For the installation use the commands below:
 ```shell
-brew tap homebrew/dupes
 brew install gnu-sed --with-default-names
 ```
 
