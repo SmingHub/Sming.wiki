@@ -61,9 +61,9 @@ git clone https://github.com/SmingHub/Sming.git
 # and it is the one where all new cool (unstable) features are landing. 
 
 # If you want to use our stable branch type the command below
-git checkout origin/master
+cd Sming && git checkout origin/master
 
-cd Sming/Sming
+cd Sming
 make
 ```
 
