@@ -72,7 +72,7 @@ make
 Open with a text editor the `.profile` file in your home directory. And add at the end the following lines:
 
 ```shell
-export ESP_HOME=/opt/esp-open/sdk
+export ESP_HOME=/opt/esp-open-sdk
 export SMING_HOME=<your-favourite-development-folder>/Sming/Sming
 ```
 
