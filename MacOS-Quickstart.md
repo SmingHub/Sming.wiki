@@ -94,7 +94,9 @@ First ensure that you can build the sample Basic_Blink from a terminal window by
 If this works without errors then type 'echo $PATH' and copy the resulting path to the clipboard.
 
 Now fire up Eclipse and go to
-    _Eclipse==>Preferences==>C/C++==>Build==>Environment_
+
+_Eclipse==>Preferences==>C/C++==>Build==>Environment_
+
 and add a new variable PATH. Paste in the path saved from the terminal session above.
 You can also add SMING_HOME and ESP_HOME variables here the same way as you set in the export commands above which will then be set for all the projects.
 
@@ -117,7 +119,9 @@ and replace it with
 This will prevent Eclipse from trying to launch miniterm and throwing an error about Inappropriate ioctl for device.
 
 You can use the built in terminal in Eclipse Oxygen by adding it using
-    _Window==>Show View==>Terminal_
+
+_Window==>Show View==>Terminal_
+
 then setting terminal type to Serial and setting the port to the port the ESP8266 is connected to. Remember to disconnect before tying to re-flash the device though.
 
 ## Compile Sming Examples
