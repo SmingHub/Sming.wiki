@@ -90,7 +90,10 @@ sudo /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices
 
 ## Using Eclipse (Oxygen) on Mac
 If you are using Eclipse to build the samples you need to make sure the path is set correctly for the make process.
-First ensure that you can build the sample Basic_Blink from a terminal window by changing to the sample folder and executing 'make'.
+
+First make sure the Makefile_macos.mk references the correct serial port for your ESP8266. This file is found in SMING_HOME and the entry for Default COM Port should show the device name your ESP8266 gets when it is plugged in.
+
+Next Ensure that you can build the sample Basic_Blink from a terminal window by changing to the sample folder and executing 'make'.
 If this works without errors then type 'echo $PATH' and copy the resulting path to the clipboard.
 
 Now fire up Eclipse and go to
