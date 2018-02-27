@@ -92,28 +92,33 @@ sudo /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices
 If you are using Eclipse to build the samples you need to make sure the path is set correctly for the make process.
 First ensure that you can build the sample Basic_Blink from a terminal window by changing to the sample folder and executing 'make'.
 If this works without errors then type 'echo $PATH' and copy the resulting path to the clipboard.
-Now fire up Eclipse and go to Eclipse==>Preferences==>C/C++==>Build==>Environment and add a new variable PATH. Paste in the path saved from the terminal session above.
+
+Now fire up Eclipse and go to
+    _Eclipse==>Preferences==>C/C++==>Build==>Environment_
+and add a new variable PATH. Paste in the path saved from the terminal session above.
 You can also add SMING_HOME and ESP_HOME variables here the same way as you set in the export commands above which will then be set for all the projects.
 
 The standard make files use miniterm.py to provide a serial terminal for debugging the ESP8266. Miniterm does not work inside Eclipse so you should open Makefile_macos.mk in the SMING_HOME folder and comment out the line
 
-KILL_TERM    ?= pkill -9 -f "$(COM_PORT) $(COM_SPEED_SERIAL)" || exit 0
+`KILL_TERM    ?= pkill -9 -f "$(COM_PORT) $(COM_SPEED_SERIAL)" || exit 0`
 
 replacing it with 
 
-KILL_TERM ?=
+`KILL_TERM ?=`
 
 Next comment out the line
 
-TERMINAL     ?= python -m serial.tools.miniterm $(COM_PORT) $(COM_SPEED_SERIAL) $(COM_OPTS)
+`TERMINAL     ?= python -m serial.tools.miniterm $(COM_PORT) $(COM_SPEED_SERIAL) $(COM_OPTS)`
 
 and replace it with
 
-TERMINAL ?=
+`TERMINAL ?=`
 
-This will prevent Eclipse trying to launch miniterm and throwing an error about Inappropriate ioctl for device.
+This will prevent Eclipse from trying to launch miniterm and throwing an error about Inappropriate ioctl for device.
 
-You can use the built in terminal in Eclipse Oxygen by adding it using Window==>Show View==>Terminal then setting terminal type to Serial and setting the port to the port the ESP8266 is connected to. Remember to disconnect before tying to re-flash the device though.
+You can use the built in terminal in Eclipse Oxygen by adding it using
+    _Window==>Show View==>Terminal_
+then setting terminal type to Serial and setting the port to the port the ESP8266 is connected to. Remember to disconnect before tying to re-flash the device though.
 
 ## Compile Sming Examples
 You can find all examples coming with Sming under the `samples` folder. 
