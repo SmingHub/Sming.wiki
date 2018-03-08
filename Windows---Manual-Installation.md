@@ -43,7 +43,7 @@ SETX ESP_HOME c:\Espressif
 
 ## 4. Make sure to have esptool2 in path environment variables (fot rBoot to work)
 ```
-git clone https://github.com/raburton/esp8266
+git clone https://github.com/raburton/esptool2
 ### Download libwinpthread-1.dll from internet and copy to esptool2 directory and $(SMING_HOME)/spiffy directory
 cd esptool2
 make
