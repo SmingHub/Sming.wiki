@@ -24,7 +24,7 @@ We are using version 5.0 of clang-format and clang-tidy on our Continuous Integr
 ## Configuration
 
 ### Rules
-The coding rules are described in the (.clang-format)[https://github.com/SmingHub/Sming/blob/develop/.clang-format] which can be found in the root directory of the project. You don't have to change anything on this file unless it is discussed and agreed coding style change.
+The coding rules are described in the [.clang-format](https://github.com/SmingHub/Sming/blob/develop/.clang-format) which can be found in the root directory of the project. You don't have to change anything on this file unless it is discussed and agreed coding style change.
 
 ### IDE integration 
 There are multiple existing integrations for IDEs that can be found at the bottom of that page [ClangFormat.html](https://clang.llvm.org/docs/ClangFormat.html).  
