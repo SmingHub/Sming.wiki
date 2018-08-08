@@ -6,7 +6,26 @@ Open an *administrative* **cmd.exe** command prompt and paste the text from the 
 # Install Latest Chocolatey
 @powershell -NoProfile -ExecutionPolicy unrestricted -Command "iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))" && SET PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin
 ```
- 
+
+## Upgrade .NET
+Choco requires recent version of .NET in order to be able to access successfully HTTPS links. To check if you need upgrade type the following command:
+
+```
+choco --v
+``` 
+
+If you see a warning similar to the one below then make sure to upgrade your .NET version.
+
+```
+Choco prefers to use TLS v1.2 if it is available, but this client is
+ running on .NET 4.3, which uses an older SSL. It's using TLS 1.0 or
+ earlier, which makes it susceptible to BEAST and also doesn't
+ implement the 1/n-1 record splitting mitigation for Cipher-Block
+ Chaining. Upgrade to at least .NET 4.5 at your earliest convenience.
+```
+
+You can upgrade the .NET version from this [direct link](https://www.microsoft.com/en-us/download/details.aspx?id=55170) or search in internet for ".NET  upgrade".
+
 ## Add package repository
 ```
 choco sources add -name smingrepo -source 'https://www.myget.org/F/sming/'
@@ -18,10 +37,9 @@ choco install -y sming
 ```
 
 _It will install automatically_
-- Unofficial Espressif Development Kit for Windows ([source](https://github.com/kireevco/chocolatey-packages/blob/master/manual/esp8266-udk/tools/chocolateyInstall.ps1))
-- Mingw & required packages ([source](https://github.com/kireevco/chocolatey-packages/blob/master/manual/sming/tools/chocolateyInstall.ps1))
-- Latest stable version of Sming ([source](https://github.com/kireevco/chocolatey-packages/blob/master/manual/sming.core/tools/chocolateyInstall.ps1))
-- Spiffy ([source](https://github.com/kireevco/chocolatey-packages/blob/master/manual/spiffy/tools/chocolateyInstall.ps1))
+- Unofficial Espressif Development Kit for Windows ([source](https://github.com/slaff/chocolatey-packages/blob/master/manual/esp8266-udk/tools/chocolateyInstall.ps1))
+- Mingw & required packages ([source](https://github.com/slaff/chocolatey-packages/blob/master/manual/sming/tools/chocolateyInstall.ps1))
+- Latest stable version of Sming ([source](https://github.com/slaff/chocolatey-packages/blob/master/manual/sming.core/tools/chocolateyInstall.ps1))
  
 If for some reason don't want UDK, mingw and Environment configured just run:
 ```powershell
