@@ -39,6 +39,7 @@ choco install -y sming
 _It will install automatically_
 - Unofficial Espressif Development Kit for Windows ([source](https://github.com/slaff/chocolatey-packages/blob/master/manual/esp8266-udk/tools/chocolateyInstall.ps1))
 - Mingw & required packages ([source](https://github.com/slaff/chocolatey-packages/blob/master/manual/sming/tools/chocolateyInstall.ps1))
+- Python
 - Latest stable version of Sming ([source](https://github.com/slaff/chocolatey-packages/blob/master/manual/sming.core/tools/chocolateyInstall.ps1))
  
 If for some reason don't want UDK, mingw and Environment configured just run:
@@ -52,7 +53,7 @@ git config --global core.autocrlf input
 ```
 
 ## Install Sming Examples (optional)
-_This will install 
+_This will install_
 
 - Java Runtime 8
 - Eclipse C/C++ ([source](https://github.com/kireevco/chocolatey-packages/blob/master/manual/eclipse-cpp/tools/chocolateyInstall.ps1))
