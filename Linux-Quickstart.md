@@ -34,10 +34,11 @@ or 1.4.0
 git clone --recursive https://github.com/pfalcon/esp-open-sdk.git
 cd esp-open-sdk
 
-sudo chown -R [username] ./ # be careful this command and do damage if used in the wrong directory, try without sudo first!
+sudo chown -R [username] ./ # be careful this command can do damage if used in the wrong directory, try without sudo first!
 make VENDOR_SDK=1.5.4 STANDALONE=y # It will take a while...
 ```
 
+The parameter `VENDOR_SDK=1.5.4` specifies that you will be using SDK version 1.5.4. Before changing this value to a newer version make sure to check that the SDK version that you have chosen is [supported](https://github.com/SmingHub/Sming#compatibility).
 
 ## Set ENV Variables
 ```shell
