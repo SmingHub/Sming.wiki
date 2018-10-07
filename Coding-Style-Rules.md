@@ -70,6 +70,53 @@ UseTab:          Always
 IndentWidth:     4
 ```
 
+## Naming
+
+<table>
+<thead>
+<tr class="header">
+<th><p>Identifier type</p></th>
+<th><p>Rules for naming</p></th>
+<th><p>Examples</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><p>Classes</p></td>
+<td><p>Class names should be nouns in <code>Upper</code><code>CamelCase</code>, with the first letter of every word capitalised. Use whole words — avoid acronyms and abbreviations (unless the abbreviation is much more widely used than the long form, such as URL or HTML).</p></td>
+<td><ul>
+<li><code>class HttpClient {}</code></li>
+<li><code>class HttpClientConnection {}</code></li>
+</ul></td>
+</tr>
+<tr class="even">
+<td><p>Methods</p></td>
+<td><p>Methods should be verbs in <code>lower</code><code>CamelCase</code> or a multi-word name that begins with a verb in lowercase; that is, with the first letter lowercase and the first letters of subsequent words in uppercase.</p></td>
+<td><ul>
+<li><code>bind();</code></li>
+<li><code>getStatus();</code></li>
+</ul></td>
+</tr>
+<tr class="odd">
+<td><p>Variables</p></td>
+<td><p>Local variables, instance variables, and class variables are also written in <code>lower</code><code>CamelCase</code>. Variable names should not start with underscore (<code>_</code>) or dollar sign (<code>$</code>) characters. This is in contrast to other coding conventions that state that underscores should be used to prefix all instance variables.</p>
+<p>Variable names should be short yet meaningful. The choice of a variable name should be mnemonic — that is, designed to indicate to the casual observer the intent of its use. One-character variable names should be avoided except for temporary &quot;throwaway&quot; variables. Common names for temporary variables are i, j, k, m, and n for integers; c, d, and e for characters.</p></td>
+<td><ul>
+<li><code>int i;</code></li>
+<li><code>char c;</code></li>
+<li><code>WebsocketClient* client;</code></li>
+</ul></td>
+</tr>
+<tr class="even">
+<td><p>Constants</p></td>
+<td><p>Constants should be written in uppercase characters separated by underscores. Constant names may also contain digits if appropriate, but not as the first character.</p></td>
+<td><ul>
+<li><code>#define MAX_PARTICIPANTS 10;</code></li>
+</ul></td>
+</tr>
+</tbody>
+</table>
+
 ## C++ Standard
 For the moment we recommend the use of C++11. The corresponding settings in clang-format are:
 ```
