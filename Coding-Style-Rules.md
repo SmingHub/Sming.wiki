@@ -83,7 +83,7 @@ IndentWidth:     4
 <tbody>
 <tr class="odd">
 <td><p>Classes</p></td>
-<td><p>Class names should be nouns in <code>Upper</code><code>CamelCase</code>, with the first letter of every word capitalised. Use whole words — avoid acronyms and abbreviations (unless the abbreviation is much more widely used than the long form, such as URL or HTML).</p></td>
+<td><p>Class names must be nouns in <code>Upper</code><code>CamelCase</code>, with the first letter of every word capitalised. Use whole words — avoid acronyms and abbreviations (unless the abbreviation is much more widely used than the long form, such as URL or HTML).</p></td>
 <td><ul>
 <li><code>class HttpClient {}</code></li>
 <li><code>class HttpClientConnection {}</code></li>
@@ -91,7 +91,7 @@ IndentWidth:     4
 </tr>
 <tr class="even">
 <td><p>Methods</p></td>
-<td><p>Methods should be verbs in <code>lower</code><code>CamelCase</code> or a multi-word name that begins with a verb in lowercase; that is, with the first letter lowercase and the first letters of subsequent words in uppercase.</p></td>
+<td><p>Methods must be either verbs in <code>lower</code><code>CamelCase</code>, or a multi-word name that begins with a verb in lowercase; that is, with the first letter lowercase and the first letters of subsequent words in uppercase.</p></td>
 <td><ul>
 <li><code>bind();</code></li>
 <li><code>getStatus();</code></li>
@@ -99,7 +99,7 @@ IndentWidth:     4
 </tr>
 <tr class="odd">
 <td><p>Variables</p></td>
-<td><p>Local variables, instance variables, and class variables are also written in <code>lower</code><code>CamelCase</code>. Variable names should not start with underscore (<code>_</code>) or dollar sign (<code>$</code>) characters. This is in contrast to other coding conventions that state that underscores should be used to prefix all instance variables.</p>
+<td><p>Local variables, instance variables, and class variables must also be written in <code>lower</code><code>CamelCase</code>. Variable names must not start with, end with or contain underscore (<code>_</code>) or dollar sign (<code>$</code>) characters. This is in constrast to some coding conventions which prefix all instance variables with underscore, however this is reserved by the C++ standard and can create problems.</p>
 <p>Variable names should be short yet meaningful. The choice of a variable name should be mnemonic — that is, designed to indicate to the casual observer the intent of its use. One-character variable names should be avoided except for temporary &quot;throwaway&quot; variables. Common names for temporary variables are i, j, k, m, and n for integers; c, d, and e for characters.</p></td>
 <td><ul>
 <li><code>int i;</code></li>
@@ -109,7 +109,7 @@ IndentWidth:     4
 </tr>
 <tr class="even">
 <td><p>Constants</p></td>
-<td><p>Constants should be written in uppercase characters separated by underscores. Constant names may also contain digits if appropriate, but not as the first character.</p></td>
+<td><p>Constants must be written in uppercase characters separated by underscores. Constant names may contain digits if appropriate, but not as the first character.</p></td>
 <td><ul>
 <li><code>#define MAX_PARTICIPANTS 10;</code></li>
 </ul></td>
