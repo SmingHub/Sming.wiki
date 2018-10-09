@@ -25,7 +25,7 @@
 * [Contributing Guide](https://github.com/SmingHub/Sming/blob/develop/CONTRIBUTING.md)
 * [Adding external sources](https://github.com/SmingHub/Sming/blob/develop/AddingExternalSource.md)
 * [Coding Style Rules](Coding-Style-Rules)
-* (Documenting the API)[Documenting-the-API]
+* [Documenting the API](Documenting-the-API)
 
 ## Troubleshooting
 * [Windows](Troubleshooting-Windows)
