@@ -13,8 +13,12 @@
 * [Arduino libraries](Arduino-libs)
 * [rBoot and OTA updates](rBoot-and-OTA-updating)
 * [API Documentation](https://sminghub.github.io/Sming/api/)
-* [Contributing](https://github.com/SmingHub/Sming/blob/develop/CONTRIBUTING.md)
-* [Coding Style Rules](https://github.com/SmingHub/Sming/wiki/Coding-Style-Rules)
+
+## Contributing
+* [Contributing Guide](https://github.com/SmingHub/Sming/blob/develop/CONTRIBUTING.md)
+* [Adding external sources](https://github.com/SmingHub/Sming/blob/develop/AddingExternalSource.md)
+* [Coding Style Rules](Coding-Style-Rules)
+* [Documenting the API](Documenting-the-API)
 
 ## Tools integration
 * [Using with CLion](Using-with-CLion)
