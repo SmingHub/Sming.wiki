@@ -1,4 +1,6 @@
-First try setting the baud rate to `74880`. The random symbols should become readable messages. If you see repeating messages containing `rf_cal[0] !=0x05` then most probably you should `initialize` the flash memory on your ESP8266 device. 
+First try setting the baud rate to `74880`. The random symbols should become readable messages. 
+
+If you see repeating messages containing `rf_cal[0] !=0x05` then most probably you should `initialize` the flash memory on your ESP8266 device. 
 
 To achieve this do the following:
 
