@@ -1,4 +1,9 @@
-First try setting the baud rate to `74880`. The random symbols should become readable messages. 
+First try setting the baud rate to `74880`. 
+Example for Linux:
+```
+python -m serial.tools.miniterm /dev/ttyUSB0 74880
+```
+The random symbols should become readable messages. 
 
 If you see repeating messages containing `rf_cal[0] !=0x05` then most probably you should `initialize` the flash memory on your ESP8266 device. 
 
