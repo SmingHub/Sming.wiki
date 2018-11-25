@@ -93,7 +93,7 @@ Add the following code:
 ```c
 rBootHttpUpdate* otaUpdater = 0;
 
-void OtaUpdate_CallBack(bool result) {
+void OtaUpdate_CallBack(rBootHttpUpdate& client, bool result) {
 	if (result == true) {
 		// success
 		uint8 slot;
