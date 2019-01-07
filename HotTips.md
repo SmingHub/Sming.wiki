@@ -8,8 +8,7 @@ Instructs the compiler to store the literal in flash (of which there is plenty) 
 Example: `String system = F("system");`
 
 **_F macro**
-This function uses the stack, and is generally preferable to the F macro, but need to be mindful of scope. The content is lost as soon as the containing block goes out of scope. Used as a function parameter, that means the end of the function call.
-Its fine to use it as a parameter to a function call though.
+This function uses the stack, and is generally preferable to the F() macro, but you need to be mindful of scope. The content is lost as soon as the containing block goes out of scope. Used as a function parameter, that means the end of the function call.
 
 Example: `println(_F("Debug started"));`
 
