@@ -22,29 +22,29 @@ In this instance PSTR_ARRAY(s, "string") can be used.
 
 **PSTR_ARRAY**
 
-To come
-
-**IMPORT_FSTR**
-
-To come
-See also HttpServer_ConfigNetwork sample for example of IMPORT_FSTR
-
+PSTR_ARRAY(_name, _str) - creates and loads string into named stack buffer
+Ensures loaded string stays in scope, unlike _F()
+ Example:
+```
+    String testfunc() {
+	//char * test = "This is a string"; <<- BAD
+	PSTR_ARRAY(test, "This is a string");
+	m_printf(test);
+	...
+	return test;
+    }
+```
 
 **JSON keys**
 
-Tip - Use the F macro without leading underscore.
+
 
 Example: `root[F("offset")] = something;`
 
 Bad: `root[_F("offset")] = something;`
 
 According to the ArduinoJson docs it should take an internal copy of char* strings, but it doesn't!
-Use F() instead.
+Tip - Use the F() macro without leading underscore instead.
 
 Sming/Sming/Libraries/ArduinoJson/include/ArduinoJson/JsonObjectKey.hpp
-
-
-
-
-
 
