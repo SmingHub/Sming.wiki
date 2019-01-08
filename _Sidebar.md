@@ -10,6 +10,7 @@
 * [Arduino libraries](Arduino-libs)
 * [rBoot and OTA updates](rBoot-and-OTA-updating)
 * [API Documentation](https://sminghub.github.io/Sming/api/)
+* [Hot Tips](HotTips)
 
 ## Contributing
 * [Contributing Guide](https://github.com/SmingHub/Sming/blob/develop/CONTRIBUTING.md)
