@@ -48,7 +48,7 @@ Tip - Use the F() macro without leading underscore instead.
 Sming/Sming/Libraries/ArduinoJson/include/ArduinoJson/JsonObjectKey.hpp
 
 ### Webpages and Spiffs
-FlashString turns out to be very useful for sending web pages. Many examples for the ESP8266 exist where a Spiffs file system is used for this purpose, but in fact Spiffs is not ideal.  If you want to release a new version of your software, and your web pages are in spiffs, you now have two things to release, so there is double the chance of something going wrong. Plus you have the challenge of presergving any usser files while refreshing just a few.
+FlashString turns out to be very useful for sending web pages, javascript, CSS and so on. Many examples for the ESP8266 exist where a Spiffs file system is used for this purpose, but in fact Spiffs is not ideal.  If you want to release a new version of your software, and your web pages are in spiffs, you now have two things to release, so there is double the chance of something going wrong. Plus you have the challenge of presergving any usser files while refreshing just a few.
 
 One solution is to use a FlashString hooked up to a FlashMemoryStream instead.
 In the example below, the CSS file is sent compressed to save time and space.  The browser asks for core.js and gets a compressed version.
