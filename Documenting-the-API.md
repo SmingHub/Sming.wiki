@@ -3,7 +3,7 @@ Sming - Documenting the API
 
 This guide describes how to document the Sming API. It is aimed at developers of the framework, not users of the framework.
 
-Sming API documentation is created using javadoc style comments within the source code. Comments are added to header files and doxygen is used to create HTML documentation. API documentation is organised as a set of _modules_, each of which represents a logical topic, e.g. Date and Time.
+Sming API documentation is created using javadoc style comments within the source code. Comments are added to header files and <a href="http://www.doxygen.nl/manual/">doxygen</a> is used to create HTML documentation. API documentation is organised as a set of _modules_, each of which represents a logical topic, e.g. Date and Time.
 
 The API documentation covers the core Sming framework and relevant parts of the ESP SDK (where this is required to use the framework). The API does not cover contributed libraries which should be documented by the upstream contributor. Within the source code tree, this includes:
 
@@ -101,3 +101,21 @@ To document a Sming framework constant, use command ///<, for example:
 `
 int8_t DayofWeek; ///< Day of week (0-6 Sunday is day 0)
 `
+
+To reference another method or function, write its name with (). Example:
+
+```
+Use `otherMethod()` instead
+```
+
+will match any method in the current class called `otherMethod`, regardless of arguments. Note the backticks \` are there just to highlight the code. If you need to be specific:
+
+```
+Use `otherMethod(const char*, int)` instead
+```
+
+To add a `See Also` section, use `@see`. Example:
+
+```
+@see `OtherClass()` for details
+```
