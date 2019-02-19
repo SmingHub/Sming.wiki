@@ -205,6 +205,41 @@ SpaceBeforeAssignmentOperators: true
 
 # Other Elements
 
+## #include guards
+
+Please follow the standard naming convention. Example:
+
+Filename: `SmingCore/Network/Http/Websocket/WsCommandHandlerResource.h`
+
+	#ifndef _SMING_CORE_NETWORK_HTTP_WEBSOCKET_WS_COMMAND_HANDLER_RESOURCE_H_
+	#define _SMING_CORE_NETWORK_HTTP_WEBSOCKET_WS_COMMAND_HANDLER_RESOURCE_H_
+	
+	...
+	
+	#endif /* _SMING_CORE_NETWORK_HTTP_WEBSOCKET_WS_COMMAND_HANDLER_RESOURCE_H_ */
+	
+## Standard file headers
+
+Please use the standard Sming header with copyright notice:
+
+```
+/****
+ * Sming Framework Project - Open Source framework for high efficiency native ESP8266 development.
+ * Created 2015 by Skurydin Alexey
+ * http://github.com/anakod/Sming
+ * All files of the Sming Core are provided under the LGPL v3 license.
+ *
+ * [Insert filename here] - [optional brief description of file]
+ *
+ * @author [date] [name] [email]
+ *
+ * [comments]
+ *
+ ****/
+```
+
+Do not include details of minor changes to the file as this is handled by GIT. It may be appropriate to add notes to identify major changes or contributions. These should be marked with a new @author tag.
+
 ## Deprecating code
 
 Where a change in the Sming API may break existing users' code, then the existing method/function/variable must be maintained for a time to allow time for migration to the new technique. Such changes should only be made if there is a good reason, for example improved reliability, performance, ease of use.
