@@ -203,3 +203,137 @@ SpaceBeforeAssignmentOperators: true
 ```
 
 
+# Other Elements
+
+## Deprecating code
+
+Where a change in the Sming API may break existing users' code, then the existing method/function/variable must be maintained for a time to allow time for migration to the new technique. Such changes should only be made if there is a good reason, for example improved reliability, performance, ease of use.
+
+Deprecation requires two steps:
+
+Step 1: Add a @deprecated tag to the method header comment so the change is flagged in the auto-generated API documentation. Include a brief explanation of the new method or technique to be adopted. See also [Documenting the API](../Documenting-the-API). Example:
+
+```
+/** @deprecated Use `anotherMethod()` instead */
+```
+
+Step 2: Append `SMING_DEPRECATED` to the method declaration so the compiler will flag a warning if that method is used during compilation.
+
+The framework and samples must build without referencing any deprecated methods, functions or variables.
+
+## Virtual Classes
+
+Sming makes extensive use of virtual classes. If you are modifying or adding virtual methods then please follow these guidelines:
+
+<table>
+<thead>
+<tr class="header">
+<th>Rule</th>
+<th>Example</th>
+<th>Rationale</th>
+</tr>
+</thead>
+<tr>
+<td>The base class must have a virtual destructor, even if it doesn't do anything.</td>
+<td><code>virtual ~Stream() {}</code></td>
+</tr>
+<tr>
+<td>Inherited classes must not prepend `virtual` or append `override` to any destructor.</td>
+<td><code>~IDataSourceStream();</code></td>
+<td>virtual destructors do not behave like regular virtual methods - they are 'chained' rather than overridden - therefore `override` is not appropriate and `virtual` is both un-necessary and unhelpful</td>
+</tr>
+<tr>
+<td>Use the `override` directive on inherited virtual methods</td>
+<td><code>int read() override;</code></td>
+<td>The compiler will ensure there is actually a base method to inherit from and generate a compiler warning if one is not found, or if parameters do not correspond.</td>
+</tr>
+</table>
+
+Please don't use empty destructors in inherited virtual classes - they're not necessary.
+
+## Common issues
+
+Some notes on commonly occurring issues.
+
+```
+
+/**
+  * @brief Basic example class
+  */
+class VirtualBuffer
+{
+public:
+	virtual ~VirtualBase
+	{
+	}
+
+	virtual unsigned getLength() const = 0;
+};
+
+/**
+  * @brief Descendant example class
+  */
+class MemoryBuffer : public VirtualBuffer
+{
+public:
+	/*
+		Note: Omit destructor if not required in descendant
+	*/
+	~VirtualDescendant()
+	{
+		/*
+			Note: delete includes null pointer check so you don't have to
+		*/
+		delete buffer;
+	}
+
+	/*
+		Use `const` qualifier for methods which don't modify object
+	 */
+	const char* getBuffer() const
+	{
+		return pos;
+	}
+	
+	/*
+		Trivial code should go into the class header file where possible.
+		Rationale: Compiler is better able to optimise code. Easier to read.
+
+		Use `override` on virtual methods
+	*/
+	unsigned getLength() const override
+	{
+		return length;
+	}
+
+	/*
+		Use methods to access member variables rather than making them public
+		Rationale: Protects data, helps when tracking down bugs
+	*/	
+	void setBuffer(char* newBuffer, unsigned newLength)
+	{
+		delete buffer;
+		buffer = newBuffer;
+		length = newLength;
+	}
+
+private:
+  	/*
+  		Each class should operate on a small, well-defined item of data.
+  	*/
+
+
+	/*
+		Class variables should be defined with initialisers, rather than using code in the constructor.
+		Rationale: Reduces/eliminates risk of un-initialised data causing unpredictable behaviour.
+	*/
+	char* buffer = nullptr;
+
+	/*
+		Remember `int` can be unsigned! If a value doesn't need to be signed, don't make it so.
+		Rationale: unsigned values are simpler to check, less likely to introduce bugs, compiler can better optimise computations
+	*/
+	unsigned length = 0;
+};
+```
+
