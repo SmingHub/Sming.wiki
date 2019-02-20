@@ -19,7 +19,7 @@ sudo apt-get install clang-format clang-tidy
 
 See the the [download](http://releases.llvm.org/download.html) page of the Clang project for installation instructions for other operating systems.
 
-We are using version 5.0 of clang-format and clang-tidy on our Continuous Integration (CI) System. If possible try to install the same version or newer on your development computer.
+We are using version 6.0 of clang-format and clang-tidy on our Continuous Integration (CI) System. If possible try to install the same version or newer on your development computer.
 
 ## Configuration
 
