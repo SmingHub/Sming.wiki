@@ -246,7 +246,7 @@ Where a change in the Sming API may break existing users' code, then the existin
 
 Deprecation requires two steps:
 
-Step 1: Add a @deprecated tag to the method header comment so the change is flagged in the auto-generated API documentation. Include a brief explanation of the new method or technique to be adopted. See also [Documenting the API](../Documenting-the-API). Example:
+Step 1: Add a @deprecated tag to the method header comment so the change is flagged in the auto-generated API documentation. Include a brief explanation of the new method or technique to be adopted. See also [Documenting the API](https://github.com/SmingHub/Sming/wiki/Documenting-the-API). Example:
 
 ```
 /** @deprecated Use `anotherMethod()` instead */
