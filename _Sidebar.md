@@ -9,12 +9,13 @@
 * [Library](Library)
 * [Arduino libraries](Arduino-libs)
 * [rBoot and OTA updates](rBoot-and-OTA-updating)
+* [Command Handler](Command-Handler)
 * [API Documentation](https://sminghub.github.io/Sming/api/)
 * [Hot Tips](HotTips)
 
 ## Contributing
 * [Contributing Guide](https://github.com/SmingHub/Sming/blob/develop/CONTRIBUTING.md)
-* [Adding external sources](https://github.com/SmingHub/Sming/blob/develop/AddingExternalSource.md)
+* [Adding external sources](Adding-third-party-libraries)
 * [Coding Style Rules](Coding-Style-Rules)
 * [Documenting the API](Documenting-the-API)
 
