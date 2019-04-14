@@ -11,6 +11,7 @@
 * [Examples](Examples)
 * [Library](Library)
 * [Arduino libraries](Arduino-libs)
+* [Debugging](Debugging)
 * [rBoot and OTA updates](rBoot-and-OTA-updating)
 * [Command Handler](Command-Handler)
 * [API Documentation](https://sminghub.github.io/Sming/api/)
