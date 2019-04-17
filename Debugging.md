@@ -112,6 +112,10 @@ $1 = true
 
 You can see more useful commands from [here](https://github.com/SmingHub/Sming/tree/develop/Sming/gdb#useful-gdb-commands).
 
+Or watch the following short video
+
+[![Short Video Tutorial](https://img.youtube.com/vi/hVwSX_7Ey8c/3.jpg)](https://www.youtube.com/watch?v=hVwSX_7Ey8c)
+
 # Debugging with visual debuggers like Eclipse CDT
 
 A good visualization helps us understand things faster. What we can do is use [Eclipse CDT](https://eclipse.org/cdt/downloads.php) and its debugging plugins to do remote debugging as we did from the command line.
