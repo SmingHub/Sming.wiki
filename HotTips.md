@@ -97,7 +97,6 @@ My webpage looks like this
   <!-- endbuild -->
 ```
 
-``` 
 After gulp runs it looks like this
 ```
   <link rel="stylesheet" href="core.css">
