@@ -77,9 +77,10 @@ But the files are big and this is a problem not just because it is slow.  The wa
 
 When a browser asks for a file it doesn't mind receiving a compressed version using gzip.  (Note that you need to add  “Content-Encoding/gzip” to the header in the response from the server).  Using gzip vastly reduces the sizes of files and it's well worth doing
 
-Another size optimisation for CSS files is remove unused CSS (UNCSS) - I recommend against this as it was too aggressive at removing stuff I really needed - YMMV.
+Another size optimisation for CSS files is to remove unused CSS (UNCSS) - I recommend against this as it was too aggressive at removing stuff I really needed - YMMV.
 
 I use gulp to automate the extraction and concatenation and compression of the CSS and JS files, here is the relevant part of my gulpfile.js:
+```
 function htm() {
 		return gulp.src(htmConfig.src)
 			.pipe(useref())
@@ -87,13 +88,17 @@ function htm() {
 			.pipe(size({ showFiles: true }))
 			.pipe(gulp.dest('web/build/'))
 	}
+```
 My webpage looks like this
-. . . 
+``` 
   <!-- build:css core.css -->
   <link rel="stylesheet" type="text/css" href="bootstrap.css">
   <link rel="stylesheet" type="text/css" href="style.css">
   <!-- endbuild -->
-. . . 
-After gulp runs it looks like this
-  <link rel="stylesheet" href="core.css">
+```
 
+``` 
+After gulp runs it looks like this
+```
+  <link rel="stylesheet" href="core.css">
+```
