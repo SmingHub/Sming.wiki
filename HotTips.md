@@ -62,3 +62,38 @@ void onSendCore_js(HttpRequest &request, HttpResponse &response)
 	response.sendDataStream(stream, MimeType::MIME_JS);
 }
 ```
+### Webpages Performance
+html markup can get quite large and the bigger the file the slower the page loads. One way to deal with that  is to remove the white space, this process is called minifying. The downside is that the result is difficult for a human to read. I recommend against it, at least in the early stages of your project.
+
+To support the HTML files there are CSS files and JS files, which must be kept locally on the server if one wants things to work even when the internet is absent.
+
+I use the bootstrap library and the CSS I write goes into another special file. The file count is now three, an HTML file and two CSS files. This is already a lot of files for a microcontroller to deal with especially if it gets download requests for all three at once.  A browser will start a download request for each file it sees, and for the ESP, any more than three is a problem, meaning we need to keep this under control.
+
+One way to deal with that is to  combine the CSS files together into one.
+
+Next we have JavaScript files which includes the custom code, the bootstrap library and the jquery library.  Three extra files.  Once again we can deal with these by combining them into one, in which We are back to having 3, one HTML file one CSS file and one JavaScript file.
+
+But the files are big and this is a problem not just because it is slow.  The watchdog does not like things to take a long time, and you will almost certainly end up with a timeout.
+
+When a browser asks for a file it doesn't mind receiving a compressed version using gzip.  (Note that you need to add  “Content-Encoding/gzip” to the header in the response from the server).  Using gzip vastly reduces the sizes of files and it's well worth doing
+
+Another size optimisation for CSS files is remove unused CSS (UNCSS) - I recommend against this as it was too aggressive at removing stuff I really needed - YMMV.
+
+I use gulp to automate the extraction and concatenation and compression of the CSS and JS files, here is the relevant part of my gulpfile.js:
+function htm() {
+		return gulp.src(htmConfig.src)
+			.pipe(useref())
+			.pipe(gzip())		// compresses to a gzip file
+			.pipe(size({ showFiles: true }))
+			.pipe(gulp.dest('web/build/'))
+	}
+My webpage looks like this
+. . . 
+  <!-- build:css core.css -->
+  <link rel="stylesheet" type="text/css" href="bootstrap.css">
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <!-- endbuild -->
+. . . 
+After gulp runs it looks like this
+  <link rel="stylesheet" href="core.css">
+
