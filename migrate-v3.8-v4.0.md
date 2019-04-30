@@ -58,3 +58,11 @@ to
 ## JSON
 
 ArduinoJson has been updated to Version 6 from version 5. See the [Version 6 Migration Guide](https://arduinojson.org/v6/doc/upgrade) for details.
+
+Also note some methods of `JsonVariant` have been removed, replacements are:
+
+`asString()` -> `as<char*>()` or `as<const char*>`. Note that `as<String>` produces a serialized version, so you'll get "null" instead of an empty/invalid result String.
+
+`asArray()` -> `as<JsonArray>()`
+
+`asObject()` -> `as<JsonObject>()`
