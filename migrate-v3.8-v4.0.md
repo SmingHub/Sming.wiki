@@ -8,15 +8,22 @@ With the new Sming version 3.9.0 there will be a lot of backwards incompatible c
 
 The folder structure has been revised to provide support for additional architectures, such as the ESP32.
 
-### SmingCore.h
+The `Sming/Arch` directory should never be accessed directly: it contains specific files for the target architecture, and may provide different header file versions to the main ones. Instead, consider these directories to be your 'root' include directories:
 
-Please change
+	Sming
+	Sming/Components
+	Sming/Core
+	Sming/Wiring
 
-	#include <SmingCore/SmingCore.h>
+Examples of #include statements:
 
-to
-
-	#include <SmingCore.h>
+Old-style | Recommended
+--- | ---
+`"SmingCore/SmingCore.h"` | `<SmingCore.h>`
+`"SmingCore/Network/SmtpClient.h"` | `<Network/SmtpClient.h>`
+`"SmingCore/Data/Stream/FlashMemoryStream.h"` | `<Data/Stream/FlashMemoryStream.h>`
+`"Wiring/WString.h"` | `<WString.h>`
+`"SmingCore/Platform/Station.h"` | `<Platform/Station.h>`
 
 ### user_include.h
 
