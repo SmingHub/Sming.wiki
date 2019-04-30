@@ -1,5 +1,3 @@
-# Migration from Sming v3.8.x to v4
-
 ## Summary
 
 With the new Sming version 3.9.0 there will be a lot of backwards incompatible changes. This page is provided to help with migrating your applications.
