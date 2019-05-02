@@ -1,10 +1,9 @@
-# Migrating from Sming v3.8.x to v4
 
-## Summary
+# Summary
 
 With the new Sming version 3.9.0 there will be a lot of backwards incompatible changes. This page is provided to help with migrating your applications.
 
-## Header files
+# Header files
 
 The folder structure has been revised to provide support for additional architectures, such as the ESP32.
 
@@ -25,7 +24,7 @@ Old-style | Recommended
 `"Wiring/WString.h"` | `<WString.h>`
 `"SmingCore/Platform/Station.h"` | `<Platform/Station.h>`
 
-### user_include.h
+## user_include.h
 
 This file is generally #included ahead of everything else so that common architecture-specific definitions are available. Unless you've made changes to the file, it is not required and you should delete it: Sming provides a default which will be used.
 
@@ -36,7 +35,7 @@ If you have made customisations, please amend the file as follows:
 
 	<< User Customisations here >>
 
-### uart driver
+## uart driver
 
 If you use the `uart.h` directly in your application, you will need to change
 
@@ -45,7 +44,7 @@ to
 
 	#include <driver/uart.h>
 
-## Application Makefile
+# Application Makefile
 
 Change
 
