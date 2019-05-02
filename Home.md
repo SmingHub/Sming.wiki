@@ -9,6 +9,7 @@
 
 ## Information
 * [Examples](Examples)
+* [Upgrade](Upgrade)
 * [Library](Library)
 * [Arduino libraries](Arduino-libs)
 * [Debugging](Debugging)
