@@ -24,6 +24,16 @@ Old-style | Recommended
 `"Wiring/WString.h"` | `<WString.h>`
 `"SmingCore/Platform/Station.h"` | `<Platform/Station.h>`
 
+## Changed Headers
+
+If you use some of the includes below directly in your application make sure to apply the following changes:
+
+Description | Old name | New name
+--| --- | ---
+uart driver | `"espinc/uart.h"` | `<driver/uart.h>`
+flesh memory    | `"flashmem.h"` | `<esp_spi_flash.h>`
+C compatible types | `<espinc/c_types_compatible.h>` | `<c_types.h>`.
+
 ## user_include.h
 
 This file is generally #included ahead of everything else so that common architecture-specific definitions are available. Unless you've made changes to the file, it is not required and you should delete it: Sming provides a default which will be used.
@@ -35,14 +45,6 @@ If you have made customisations, please amend the file as follows:
 
 	<< User Customisations here >>
 
-## uart driver
-
-If you use the `uart.h` directly in your application, you will need to change
-
-	#include "espinc/uart.h"
-to
-
-	#include <driver/uart.h>
 
 # Application Makefile
 
@@ -52,9 +54,9 @@ Change
 	
 to
 
-	include $(SMING_HOME)/Makefile-app.mk
+	include $(SMING_HOME)/Makefile-app.mk  
 
-## JSON
+# JSON
 
 ArduinoJson has been updated to Version 6 from version 5. See the [Version 6 Migration Guide](https://arduinojson.org/v6/doc/upgrade) for details.
 
