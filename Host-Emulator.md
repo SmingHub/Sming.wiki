@@ -1,0 +1,77 @@
+The latest versions of Sming allow most of components of the library and the sample applications to be compiled on a Linux host system and be tested before uploading them to the microcontroller. 
+
+# Requirements
+
+##  Modern Linux distribution
+Most popular modern distributions should be fine. At the moment we develop only with Ubuntu 16.04 and 18.04.
+
+## C/C++ 32 bit compiler and libraries
+
+If your OS is 64 bit then you should install also 32 bit C/C++ compiler and libraries. Under Ubuntu those can be installed using the command below
+
+```
+sudo apt-get install libc6-dev-i386 gcc-multilib g++-multilib
+```
+
+## CMake 3.8 or newer
+For the compilation of LWIP `CMake` version 3.8 or newer is required. In order to get newer Cmake version under Ubuntu 16.04 one should execute the commands below:
+
+```
+cd /tmp
+wget https://github.com/Kitware/CMake/releases/download/v3.14.4/cmake-3.14.4-Linux-x86_64.sh 
+sudo mkdir /opt/cmake
+sudo sh cmake-3.14.4-Linux-x86_64.sh --prefix=/opt/cmake
+sudo mv /usr/bin/cmake /usr/bin/cmake.orig
+sudo ln -s /opt/cmake/bin/cmake /usr/bin/cmake
+```
+
+# Compilation
+
+## Environment variables
+The following environmental variable have to be set to use `Host` as the desired architecture. 
+```
+export SMING_ARCH=Host
+```
+
+## Clean-up
+Make sure that you are working on a clean source code tree. The following commands may help:
+
+```
+cd $SMING_HOME
+make dist-clean
+```
+
+## Sample compilation
+TBD: Compile a sample as usual using the following command sequence:
+```
+cd $SMING_HOME/../samples/Basic_Blink
+make 
+```
+
+# Running on the host
+Once the sample is compiled you can run it on the host using the command below:
+```
+make run
+```
+
+## Networking
+Support is provided via TAP network interface (a virtual network layer operating at the ethernet frame level). A TAP interface must be created first, and requires root privilege:
+
+```
+sudo ip tuntap add dev tap0 mode tap user `whoami`
+sudo ip a a dev tap0 192.168.13.1/24
+sudo ifconfig tap0 up
+```
+
+This creates the `tap0` interface. The emulator will automatically select the first `tap` interface found. To override this, use the `--ifname` option.
+
+# Troubleshooting
+
+## Issue 1: fatal error: sys/cdefs.h: No such file or directory
+Make sure to install the 32bit version of the GNU C and C++ compiler,  development package and libraries.
+
+## Issue 2: fatal error: bits/c++config.h: No such file or directory
+Make sure to install the 32bit version of the GNU C and C++ compiler,  development package and libraries.
+
+# Further reading
+Make sure to read the [Host architecture Readme.md](https://github.com/mikee47/Sming/blob/feature/Arch-Host-DEV/Sming/Arch/Host/readme.md) file.
