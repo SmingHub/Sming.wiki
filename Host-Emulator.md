@@ -50,7 +50,8 @@ make dist-clean
 ```
 
 ## Sample compilation
-TBD: Compile a sample as usual using the following command sequence:
+Compile a sample as usual using the following command sequence:
+
 ```
 cd $SMING_HOME/../samples/Basic_Blink
 make 
@@ -58,6 +59,13 @@ make
 
 # Running on the host
 Once the sample is compiled you can run it on the host using the command below:
+```
+make flash
+```
+
+This will create a file system and run the code.
+
+If you would like to run the code only then use the following command:
 ```
 make run
 ```
@@ -69,6 +77,17 @@ Support is provided via TAP network interface (a virtual network layer operating
 sudo ip tuntap add dev tap0 mode tap user `whoami`
 sudo ip a a dev tap0 192.168.13.1/24
 sudo ifconfig tap0 up
+
+# The following lines are needed if you plan to access Internet
+sudo sysctl net.ipv4.ip_forward=1
+sudo sysctl net.ipv6.conf.default.forwarding=1
+sudo sysctl net.ipv6.conf.all.forwarding=1
+
+export INTERNET_IF=wlan0 # <!--- Make sure to replace wlan0 with the network interface connected to Internet
+
+sudo iptables -t nat -A POSTROUTING -o $INTERNET_IF -j MASQUERADE
+sudo iptables -A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+sudo iptables -A FORWARD -i tap0 -o $INTERNET_IF -j ACCEPT
 ```
 
 This creates the `tap0` interface. The emulator will automatically select the first `tap` interface found. To override this, use the `--ifname` option.
