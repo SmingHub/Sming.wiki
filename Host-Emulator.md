@@ -33,7 +33,15 @@ The following environmental variable have to be set to use `Host` as the desired
 export SMING_ARCH=Host
 ```
 
-## Clean-up
+## Debug Build
+If you plan to use a debugger make sure to set the following environmental variables before compiling the code:
+
+```
+export ENABLE_GDB=1  
+export ENABLE_LWIPDEBUG=1  # <!-- this will compile also LWIP with debug symbols
+```
+
+## Initial Clean-up
 Make sure that you are working on a clean source code tree. The following commands may help:
 
 ```
