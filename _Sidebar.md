@@ -19,6 +19,7 @@
 * [Contributing Guide](https://github.com/SmingHub/Sming/blob/develop/CONTRIBUTING.md)
 * [Adding external sources](Adding-third-party-libraries)
 * [Coding Style Rules](Coding-Style-Rules)
+* [Host Emulator](Host-Emulator)
 * [Documenting the API](Documenting-the-API)
 
 ## Tools integration
