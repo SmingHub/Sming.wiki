@@ -1,4 +1,4 @@
-The latest versions of Sming allow most of components of the library and the sample applications to be compiled on a Linux host system and be tested before uploading them to the microcontroller. 
+The latest versions of Sming allow most of components of the library and the sample applications to be compiled on a Linux/Windows host system and be tested before uploading them to the microcontroller. 
 
 # Requirements
 
@@ -10,7 +10,7 @@ Most popular modern distributions should be fine. At the moment we develop only 
 If your OS is 64 bit then you should install also 32 bit C/C++ compiler and libraries. Under Ubuntu those can be installed using the command below
 
 ```
-sudo apt-get install libc6-dev-i386 gcc-multilib g++-multilib
+sudo apt-get install gcc-multilib g++-multilib
 ```
 
 ## CMake 3.8 or newer
@@ -101,4 +101,4 @@ Make sure to install the 32bit version of the GNU C and C++ compiler,  developme
 Make sure to install the 32bit version of the GNU C and C++ compiler,  development package and libraries.
 
 # Further reading
-Make sure to read the [Host architecture Readme.md](https://github.com/mikee47/Sming/blob/feature/Arch-Host-DEV/Sming/Arch/Host/readme.md) file.
+Make sure to read the [Host architecture Readme.md](https://github.com/SmingHub/Sming/blob/develop/Sming/Arch/Host/readme.md) file.
