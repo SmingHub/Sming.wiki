@@ -1,5 +1,7 @@
 The latest versions of Sming allow most of components of the library and the sample applications to be compiled on a Linux/Windows host system and be tested before uploading them to the microcontroller. 
 
+If you want to try it we have [interactive tutorial](https://www.katacoda.com/slaff/scenarios/sming-host-emulator) that can be run directly from  your browser.
+
 # Requirements
 
 ##  Modern Linux distribution
