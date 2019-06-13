@@ -59,6 +59,10 @@ cd $SMING_HOME/../samples/Basic_Blink
 make 
 ```
 
+## Adapting existing code
+
+You may need to modify your existing applications to work with the emulator. Architecture-specific code should be moved into separate code modules. Code that is specific to the ESP8266 may be conditionally compiled using `#ifdef ARCH_ESP8266`. Similarly, you can check if the code is compiled for the emulator using `#ifdef ARCH_HOST`.
+
 # Running on the host
 Once the sample is compiled you can run it on the host using the command below:
 ```
