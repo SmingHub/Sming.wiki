@@ -77,7 +77,7 @@ make run
 ```
 
 ## Networking
-Support is provided via TAP network interface (a virtual network layer operating at the ethernet frame level). A TAP interface must be created first, and requires root privilege:
+Support is provided via TAP network interface (a virtual network layer operating at the ethernet frame level). A TAP interface must be created first, and requires root privilege. You can use the `Sming/Arch/Host/Tools/setup-network-linux.sh`. Here is the manual approach:
 
 ```
 sudo ip tuntap add dev tap0 mode tap user `whoami`
