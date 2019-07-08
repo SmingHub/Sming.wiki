@@ -100,4 +100,4 @@ make flash
 
 ## Configuration
 You might want to configure your project before building.
-Edit **Makefile-user.mk**
+Edit **component.mk** [Prior to July 2019 this was Makefile-user.mk]
