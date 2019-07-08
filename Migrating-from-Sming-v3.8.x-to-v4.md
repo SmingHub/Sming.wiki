@@ -48,22 +48,30 @@ If you have made customisations, please amend the file as follows:
 
 # Application Makefile
 
-Change
+Instead of `Makefile-user.mk` a project should provide a `component.mk`. To convert to the new style:
 
-	include $(SMING_HOME)/Makefile-rboot.mk
-	
-to
+1. Copy `Makefile` and `component.mk` from the `Basic_Blink` sample project
+2. Copy any customisations from `Makefile-user.mk` into `component.mk` file. (Or, rename `Makefile-user.mk` to `component.mk` then edit it.)
+3. Delete `Makefile-user.mk`
+4. If the project uses any Arduino libraries, set the `ARDUINO_LIBRARIES` variable
 
-	include $(SMING_HOME)/Makefile-app.mk  
+You can find more detailed information about `component.mk` in `Sming/building.md`.
 
 # JSON
 
 ArduinoJson has been updated to Version 6 from version 5. See the [Version 6 Migration Guide](https://arduinojson.org/v6/doc/upgrade) for details.
 
-Also note some methods of `JsonVariant` have been removed, replacements are:
+Note some methods of `JsonVariant` have been removed, replacements are:
 
 `asString()` -> `as<char*>()` or `as<const char*>`. Note that `as<String>` produces a serialized version, so you'll get "null" instead of an empty/invalid result String.
 
 `asArray()` -> `as<JsonArray>()`
 
 `asObject()` -> `as<JsonObject>()`
+
+There are also some useful helper functions available in the `Json` namespace. See `Libraries/ArduinoJson6/include/ArduinoJson.h`.
+
+ArduinoJson is now an optional Component, so you need to make a couple of changes to use it:
+
+* Add `ARDUINO_LIBRARIES=ArduinoJson6` to the project's component.mk file. To support migration of existing projects, you can elect to continue using version 5 by specifying `ArduinoJson5` instead.
+* Add `#include <JsonObjectStream.h>` to your source code. If you're not using the stream class, add `#include <ArduinoJson.h>` instead.
