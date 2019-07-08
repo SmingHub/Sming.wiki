@@ -65,7 +65,7 @@ git clone https://github.com/SmingHub/Sming.git
 cd Sming && git checkout origin/master
 
 ```
-[Note: Prior to June 2019, we advised to build a library, this is done automatically now]
+[Note: Prior to July 2019, the next step was to build the sming library, this is no longer necessary; it is done automatically now.  Further information read $SMING_HOME/building.md]
 
 ## Install esptool.py:
 ```shell
