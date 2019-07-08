@@ -1,3 +1,5 @@
+These instructions are out of date as of July 2019 version of Sming.  Minor amendments need to be made to comply with [building.md](https://github.com/SmingHub/Sming/blob/develop/Sming/building.md)
+
 ## Install Chocolatey
 This is a package manager, like apt-get but for Windows. Official website: https://chocolatey.org
  
