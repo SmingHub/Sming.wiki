@@ -63,10 +63,8 @@ git clone https://github.com/SmingHub/Sming.git
 
 # If you want to use our stable branch type the command below
 cd Sming && git checkout origin/master
-
-cd Sming
-make
 ```
+[Note: Prior to June 2019, we advised to build a library, this is done automatically now]
 
 ## Install esptool.py:
 ```shell
