@@ -53,7 +53,7 @@ because this library has defaults for a nutter and programmers (like myself add 
  
 ## Get and Build Sming Core:
 ```shell
-cd $SMING_HOME/../..
+cd /opt          #{or whichever folder you chose to use}
 git clone https://github.com/SmingHub/Sming.git
 # Warning: Do NOT use the --recursive option for the command above. 
 #          Our build mechanism will take care to get the third-party sources and patch them, if needed.
