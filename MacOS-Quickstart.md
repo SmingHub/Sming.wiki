@@ -22,10 +22,28 @@ brew install Caskroom/cask/eclipse-cpp
 ## Install build toolchain
 ```shell 
 brew install binutils coreutils automake wget gawk libtool gettext gperf grep
+```
+
+## Install GNU sed
+
+Install gnu-sed and make sure that it is the default `sed` command line application. 
+
+### Option 1: using $PATH
+
+Install gnu-sed
+```
+brew install gnu-sed
+```
+
+Add `<brew install root>/opt/gnu-sed/libexec/gnubin` to your `$PATH` to make gnu-sed the default `sed` command. Include this in your `~/.profile` or equivalent to set the value permanently. 
+
+```
 export PATH="/usr/local/opt/gnu-sed/libexec/gnubin:$PATH"
 ```
 
-Install gnu-sed and make sure that it is the default `sed` command line application. 
+### Option 2: using --with-default-names
+_(Note: this doesn't work with Homebrew 2.1.11, `--with-default-names` isn't available.)_
+
 For the installation use the commands below:
 ```shell
 brew install gnu-sed --with-default-names
