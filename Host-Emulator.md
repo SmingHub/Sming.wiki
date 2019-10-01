@@ -107,4 +107,4 @@ Make sure to install the 32bit version of the GNU C and C++ compiler,  developme
 Make sure to install the 32bit version of the GNU C and C++ compiler,  development package and libraries.
 
 # Further reading
-Make sure to read the [Host architecture Readme.md](https://github.com/SmingHub/Sming/blob/develop/Sming/Arch/Host/README.rst) file.
+Make sure to read the [Host architecture README](https://github.com/SmingHub/Sming/blob/develop/Sming/Arch/Host/README.rst) file.
