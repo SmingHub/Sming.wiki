@@ -1,8 +1,9 @@
 # Sming
 **Let's do smart things!!!**
 
-## Introduction
-This is the documentation for the latest stable version. Which at the moment is 3.8.x. If you are looking for the documentation for the latest `develop` version (planned to be released as 4.0.0) then take a look at https://sming.readthedocs.io/en/latest/
+## !!!Important!!!
+This is the documentation for the old 3.8.x version. 
+If you are looking for the documentation for the latest version take a look at https://sming.readthedocs.io/en/latest/
 
 ## Quick Start
 * [Windows](Windows-Quickstart)
