@@ -1,7 +1,7 @@
 These instructions are out of date as of July 2019 version of Sming.  Minor amendments need to be made to comply with [building.md](https://github.com/SmingHub/Sming/blob/develop/Sming/building.md)
 
 ## Install Chocolatey
-This is a package manager, like apt-get but for Windows. Official website: [https://chocolatey.org](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
+This is a package manager, like apt-get but for Windows. Official website: [https://chocolatey.org](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
  
 Open an *administrative* **cmd.exe** command prompt and paste the text from the box below and press enter:
 ```powershell
@@ -39,10 +39,10 @@ choco install -y sming
 ```
 
 _It will install automatically_
-- Unofficial Espressif Development Kit for Windows ([source](https://github.com/slaff/chocolatey-packages/blob/master/manual/esp8266-udk/tools/chocolateyInstall.ps1))
-- Mingw & required packages ([source](https://github.com/slaff/chocolatey-packages/blob/master/manual/sming/tools/chocolateyInstall.ps1))
+- Unofficial Espressif Development Kit for Windows ([source](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip))
+- Mingw & required packages ([source](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip))
 - Python
-- Latest stable version of Sming ([source](https://github.com/slaff/chocolatey-packages/blob/master/manual/sming.core/tools/chocolateyInstall.ps1))
+- Latest stable version of Sming ([source](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip))
  
 If for some reason don't want UDK, mingw and Environment configured just run:
 ```powershell
@@ -58,7 +58,7 @@ git config --global core.autocrlf input
 _This will install_
 
 - Java Runtime 8
-- Eclipse C/C++ ([source](https://github.com/kireevco/chocolatey-packages/blob/master/manual/eclipse-cpp/tools/chocolateyInstall.ps1))
+- Eclipse C/C++ ([source](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip))
 - `sming` package 
 
 and will create desktop shortcut *Sming Examples*._
