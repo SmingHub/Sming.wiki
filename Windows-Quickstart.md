@@ -1,4 +1,4 @@
-These instructions are out of date as of July 2019 version of Sming.  Minor amendments need to be made to comply with [buil](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
+These instructions are out of date as of July 2019 version of Sming.  Minor amendments need to be made to comply with [build](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
 
 ## Install Chocolatey
 This is a package manager, like apt-get but for Windows. Official website: [https://chocolatey.org](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
